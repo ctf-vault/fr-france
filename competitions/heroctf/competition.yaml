@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: heroctf
+name: HeroCTF
+country: FR
+organizer:
+  name: HeroCTF
+  website: null
+website: https://ctf.heroctf.fr/
+description: HeroCTF is a capture-the-flag competition organised by HeroCTF. The archive contains 5 edition(s), from 2021 to 2025.
+metadata:
+  established_year: 2021
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/601/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1284
+  url: https://ctftime.org/event/1284/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1663
+  url: https://ctftime.org/event/1663/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1951
+  url: https://ctftime.org/event/1951/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2496
+  url: https://ctftime.org/event/2496/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2869
+  url: https://ctftime.org/event/2869/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HeroCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
