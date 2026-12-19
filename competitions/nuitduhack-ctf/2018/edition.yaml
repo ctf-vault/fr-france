@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: nuitduhack-ctf-2018
+competition_id: nuitduhack-ctf
+year: 2018
+name: Nuit du Hack 2018
+status: completed
+verification: verified
+dates:
+  start: '2018-03-30'
+  end: '2018-03-31'
+statistics:
+  participant_count: 150
+  challenge_count: null
+references:
+- title: CTFtime event 583
+  url: https://ctftime.org/event/583/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/NuitduHack/2018/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
