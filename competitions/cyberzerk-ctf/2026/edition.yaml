@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: cyberzerk-ctf-2026
+competition_id: cyberzerk-ctf
+year: 2026
+name: CyberZerk 2026
+status: completed
+verification: verified
+dates:
+  start: '2026-11-09'
+  end: '2026-11-22'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: CTFtime event 3499
+  url: https://ctftime.org/event/3499/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CyberZerk/2026
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
