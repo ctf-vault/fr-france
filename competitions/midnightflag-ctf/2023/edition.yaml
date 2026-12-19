@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: midnightflag-ctf-2023
+competition_id: midnightflag-ctf
+year: 2023
+name: Midnight Flag 2023
+status: completed
+verification: verified
+dates:
+  start: '2023-04-14'
+  end: '2023-04-15'
+statistics:
+  participant_count: 60
+  challenge_count: null
+references:
+- title: CTFtime event 1947
+  url: https://ctftime.org/event/1947/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/MidnightFlag/2023
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

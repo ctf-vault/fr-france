@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: midnightflag-ctf
+name: Midnight Flag
+country: FR
+organizer:
+  name: Midnight Flag - INFEKTION
+  website: https://esna.bzh/
+website: https://midnightflag.fr/
+description: Midnight Flag is a capture-the-flag competition organised by Midnight Flag - INFEKTION. The archive contains 3 edition(s), from 2023 to 2026.
+metadata:
+  established_year: 2023
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/761/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1947
+  url: https://ctftime.org/event/1947/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2295
+  url: https://ctftime.org/event/2295/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3105
+  url: https://ctftime.org/event/3105/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/MidnightFlag
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
