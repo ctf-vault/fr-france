@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: 4ts-ctf-2024
+competition_id: 4ts-ctf
+year: 2024
+name: 4TS 2024
+status: completed
+verification: verified
+dates:
+  start: '2024-11-08'
+  end: '2024-11-10'
+statistics:
+  participant_count: 44
+  challenge_count: null
+references:
+- title: CTFtime event 2545
+  url: https://ctftime.org/event/2545/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/4TS/2024
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
