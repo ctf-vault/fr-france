@@ -5,561 +5,561 @@
         {
           "divisions": [],
           "name": "4TS 2024",
-          "path": "competitions/4ts/2024",
+          "path": "competitions/4ts-ctf/2024",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "blockchain",
-                  "id": "4ts-2024-main-blockchain-001",
+                  "id": "4ts-ctf-2024-main-blockchain-001",
                   "name": "EVM_Flattened_Vyper",
-                  "path": "competitions/4ts/2024/rounds/main/blockchain/001-evm-flattened-vyper",
+                  "path": "competitions/4ts-ctf/2024/rounds/main/blockchain/001-evm-flattened-vyper",
                   "slug": "001-evm-flattened-vyper"
                 },
                 {
                   "category": "blockchain",
-                  "id": "4ts-2024-main-blockchain-002",
+                  "id": "4ts-ctf-2024-main-blockchain-002",
                   "name": "EVM_Intro",
-                  "path": "competitions/4ts/2024/rounds/main/blockchain/002-evm-intro",
+                  "path": "competitions/4ts-ctf/2024/rounds/main/blockchain/002-evm-intro",
                   "slug": "002-evm-intro"
                 },
                 {
                   "category": "blockchain",
-                  "id": "4ts-2024-main-blockchain-003",
+                  "id": "4ts-ctf-2024-main-blockchain-003",
                   "name": "Kitty_Kitty_Bank",
-                  "path": "competitions/4ts/2024/rounds/main/blockchain/003-kitty-kitty-bank",
+                  "path": "competitions/4ts-ctf/2024/rounds/main/blockchain/003-kitty-kitty-bank",
                   "slug": "003-kitty-kitty-bank"
                 },
                 {
                   "category": "crypto",
-                  "id": "4ts-2024-main-crypto-001",
+                  "id": "4ts-ctf-2024-main-crypto-001",
                   "name": "Gam_Gam",
-                  "path": "competitions/4ts/2024/rounds/main/crypto/001-gam-gam",
+                  "path": "competitions/4ts-ctf/2024/rounds/main/crypto/001-gam-gam",
                   "slug": "001-gam-gam"
                 },
                 {
                   "category": "crypto",
-                  "id": "4ts-2024-main-crypto-002",
+                  "id": "4ts-ctf-2024-main-crypto-002",
                   "name": "Matematik",
-                  "path": "competitions/4ts/2024/rounds/main/crypto/002-matematik",
+                  "path": "competitions/4ts-ctf/2024/rounds/main/crypto/002-matematik",
                   "slug": "002-matematik"
                 },
                 {
                   "category": "crypto",
-                  "id": "4ts-2024-main-crypto-003",
+                  "id": "4ts-ctf-2024-main-crypto-003",
                   "name": "Not_so_private",
-                  "path": "competitions/4ts/2024/rounds/main/crypto/003-not-so-private",
+                  "path": "competitions/4ts-ctf/2024/rounds/main/crypto/003-not-so-private",
                   "slug": "003-not-so-private"
                 },
                 {
                   "category": "misc",
-                  "id": "4ts-2024-main-misc-001",
+                  "id": "4ts-ctf-2024-main-misc-001",
                   "name": "1_Pilote",
-                  "path": "competitions/4ts/2024/rounds/main/misc/001-1-pilote",
+                  "path": "competitions/4ts-ctf/2024/rounds/main/misc/001-1-pilote",
                   "slug": "001-1-pilote"
                 },
                 {
                   "category": "misc",
-                  "id": "4ts-2024-main-misc-002",
+                  "id": "4ts-ctf-2024-main-misc-002",
                   "name": "6_The_Website_2",
-                  "path": "competitions/4ts/2024/rounds/main/misc/002-6-the-website-2",
+                  "path": "competitions/4ts-ctf/2024/rounds/main/misc/002-6-the-website-2",
                   "slug": "002-6-the-website-2"
                 },
                 {
                   "category": "misc",
-                  "id": "4ts-2024-main-misc-003",
+                  "id": "4ts-ctf-2024-main-misc-003",
                   "name": "Discasino",
-                  "path": "competitions/4ts/2024/rounds/main/misc/003-discasino",
+                  "path": "competitions/4ts-ctf/2024/rounds/main/misc/003-discasino",
                   "slug": "003-discasino"
                 },
                 {
                   "category": "misc",
-                  "id": "4ts-2024-main-misc-004",
+                  "id": "4ts-ctf-2024-main-misc-004",
                   "name": "Discasino_Two",
-                  "path": "competitions/4ts/2024/rounds/main/misc/004-discasino-two",
+                  "path": "competitions/4ts-ctf/2024/rounds/main/misc/004-discasino-two",
                   "slug": "004-discasino-two"
                 },
                 {
                   "category": "misc",
-                  "id": "4ts-2024-main-misc-005",
+                  "id": "4ts-ctf-2024-main-misc-005",
                   "name": "Insanity_check_1",
-                  "path": "competitions/4ts/2024/rounds/main/misc/005-insanity-check-1",
+                  "path": "competitions/4ts-ctf/2024/rounds/main/misc/005-insanity-check-1",
                   "slug": "005-insanity-check-1"
                 },
                 {
                   "category": "misc",
-                  "id": "4ts-2024-main-misc-006",
+                  "id": "4ts-ctf-2024-main-misc-006",
                   "name": "Insanity_check_2",
-                  "path": "competitions/4ts/2024/rounds/main/misc/006-insanity-check-2",
+                  "path": "competitions/4ts-ctf/2024/rounds/main/misc/006-insanity-check-2",
                   "slug": "006-insanity-check-2"
                 },
                 {
                   "category": "misc",
-                  "id": "4ts-2024-main-misc-007",
+                  "id": "4ts-ctf-2024-main-misc-007",
                   "name": "Stirling",
-                  "path": "competitions/4ts/2024/rounds/main/misc/007-stirling",
+                  "path": "competitions/4ts-ctf/2024/rounds/main/misc/007-stirling",
                   "slug": "007-stirling"
                 },
                 {
                   "category": "misc",
-                  "id": "4ts-2024-main-misc-008",
+                  "id": "4ts-ctf-2024-main-misc-008",
                   "name": "Water_on_Mars",
-                  "path": "competitions/4ts/2024/rounds/main/misc/008-water-on-mars",
+                  "path": "competitions/4ts-ctf/2024/rounds/main/misc/008-water-on-mars",
                   "slug": "008-water-on-mars"
                 },
                 {
                   "category": "osint",
-                  "id": "4ts-2024-main-osint-001",
+                  "id": "4ts-ctf-2024-main-osint-001",
                   "name": "Holidays",
-                  "path": "competitions/4ts/2024/rounds/main/osint/001-holidays",
+                  "path": "competitions/4ts-ctf/2024/rounds/main/osint/001-holidays",
                   "slug": "001-holidays"
                 },
                 {
                   "category": "osint",
-                  "id": "4ts-2024-main-osint-002",
+                  "id": "4ts-ctf-2024-main-osint-002",
                   "name": "Hoot_Hoot",
-                  "path": "competitions/4ts/2024/rounds/main/osint/002-hoot-hoot",
+                  "path": "competitions/4ts-ctf/2024/rounds/main/osint/002-hoot-hoot",
                   "slug": "002-hoot-hoot"
                 },
                 {
                   "category": "osint",
-                  "id": "4ts-2024-main-osint-003",
+                  "id": "4ts-ctf-2024-main-osint-003",
                   "name": "Secret_meeting",
-                  "path": "competitions/4ts/2024/rounds/main/osint/003-secret-meeting",
+                  "path": "competitions/4ts-ctf/2024/rounds/main/osint/003-secret-meeting",
                   "slug": "003-secret-meeting"
                 },
                 {
                   "category": "osint",
-                  "id": "4ts-2024-main-osint-004",
+                  "id": "4ts-ctf-2024-main-osint-004",
                   "name": "Targets",
-                  "path": "competitions/4ts/2024/rounds/main/osint/004-targets",
+                  "path": "competitions/4ts-ctf/2024/rounds/main/osint/004-targets",
                   "slug": "004-targets"
                 },
                 {
                   "category": "pwn",
-                  "id": "4ts-2024-main-pwn-001",
+                  "id": "4ts-ctf-2024-main-pwn-001",
                   "name": "Pas_ouf",
-                  "path": "competitions/4ts/2024/rounds/main/pwn/001-pas-ouf",
+                  "path": "competitions/4ts-ctf/2024/rounds/main/pwn/001-pas-ouf",
                   "slug": "001-pas-ouf"
                 },
                 {
                   "category": "rev",
-                  "id": "4ts-2024-main-rev-001",
+                  "id": "4ts-ctf-2024-main-rev-001",
                   "name": "Reverse_Readme",
-                  "path": "competitions/4ts/2024/rounds/main/rev/001-reverse-readme",
+                  "path": "competitions/4ts-ctf/2024/rounds/main/rev/001-reverse-readme",
                   "slug": "001-reverse-readme"
                 },
                 {
                   "category": "web",
-                  "id": "4ts-2024-main-web-001",
+                  "id": "4ts-ctf-2024-main-web-001",
                   "name": "Homelab_More_like_Pwnlab",
-                  "path": "competitions/4ts/2024/rounds/main/web/001-homelab-more-like-pwnlab",
+                  "path": "competitions/4ts-ctf/2024/rounds/main/web/001-homelab-more-like-pwnlab",
                   "slug": "001-homelab-more-like-pwnlab"
                 },
                 {
                   "category": "web",
-                  "id": "4ts-2024-main-web-002",
+                  "id": "4ts-ctf-2024-main-web-002",
                   "name": "My_Sky_Blog",
-                  "path": "competitions/4ts/2024/rounds/main/web/002-my-sky-blog",
+                  "path": "competitions/4ts-ctf/2024/rounds/main/web/002-my-sky-blog",
                   "slug": "002-my-sky-blog"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/4ts/2024/rounds/main"
+              "path": "competitions/4ts-ctf/2024/rounds/main"
             }
           ],
           "year": 2024
         }
       ],
-      "id": "4ts",
+      "id": "4ts-ctf",
       "name": "4TS",
-      "path": "competitions/4ts"
+      "path": "competitions/4ts-ctf"
     },
     {
       "editions": [
         {
           "divisions": [],
           "name": "Auvergnhack 2025",
-          "path": "competitions/auvergnhack/2025",
+          "path": "competitions/auvergn-hack-ctf/2025",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "auvergnhack-2025-main-crypto-001",
+                  "id": "auvergn-hack-ctf-2025-main-crypto-001",
                   "name": "Foreign_Language",
-                  "path": "competitions/auvergnhack/2025/rounds/main/crypto/001-foreign-language",
+                  "path": "competitions/auvergn-hack-ctf/2025/rounds/main/crypto/001-foreign-language",
                   "slug": "001-foreign-language"
                 },
                 {
                   "category": "crypto",
-                  "id": "auvergnhack-2025-main-crypto-002",
+                  "id": "auvergn-hack-ctf-2025-main-crypto-002",
                   "name": "Invisible_Communication",
-                  "path": "competitions/auvergnhack/2025/rounds/main/crypto/002-invisible-communication",
+                  "path": "competitions/auvergn-hack-ctf/2025/rounds/main/crypto/002-invisible-communication",
                   "slug": "002-invisible-communication"
                 },
                 {
                   "category": "crypto",
-                  "id": "auvergnhack-2025-main-crypto-003",
+                  "id": "auvergn-hack-ctf-2025-main-crypto-003",
                   "name": "Monkey_News",
-                  "path": "competitions/auvergnhack/2025/rounds/main/crypto/003-monkey-news",
+                  "path": "competitions/auvergn-hack-ctf/2025/rounds/main/crypto/003-monkey-news",
                   "slug": "003-monkey-news"
                 },
                 {
                   "category": "crypto",
-                  "id": "auvergnhack-2025-main-crypto-004",
+                  "id": "auvergn-hack-ctf-2025-main-crypto-004",
                   "name": "Planet_Of_Apes",
-                  "path": "competitions/auvergnhack/2025/rounds/main/crypto/004-planet-of-apes",
+                  "path": "competitions/auvergn-hack-ctf/2025/rounds/main/crypto/004-planet-of-apes",
                   "slug": "004-planet-of-apes"
                 },
                 {
                   "category": "crypto",
-                  "id": "auvergnhack-2025-main-crypto-005",
+                  "id": "auvergn-hack-ctf-2025-main-crypto-005",
                   "name": "The_Wild_Forest",
-                  "path": "competitions/auvergnhack/2025/rounds/main/crypto/005-the-wild-forest",
+                  "path": "competitions/auvergn-hack-ctf/2025/rounds/main/crypto/005-the-wild-forest",
                   "slug": "005-the-wild-forest"
                 },
                 {
                   "category": "crypto",
-                  "id": "auvergnhack-2025-main-crypto-006",
+                  "id": "auvergn-hack-ctf-2025-main-crypto-006",
                   "name": "Titi",
-                  "path": "competitions/auvergnhack/2025/rounds/main/crypto/006-titi",
+                  "path": "competitions/auvergn-hack-ctf/2025/rounds/main/crypto/006-titi",
                   "slug": "006-titi"
                 },
                 {
                   "category": "forensics",
-                  "id": "auvergnhack-2025-main-forensics-001",
+                  "id": "auvergn-hack-ctf-2025-main-forensics-001",
                   "name": "StratoMonk_1",
-                  "path": "competitions/auvergnhack/2025/rounds/main/forensics/001-stratomonk-1",
+                  "path": "competitions/auvergn-hack-ctf/2025/rounds/main/forensics/001-stratomonk-1",
                   "slug": "001-stratomonk-1"
                 },
                 {
                   "category": "forensics",
-                  "id": "auvergnhack-2025-main-forensics-002",
+                  "id": "auvergn-hack-ctf-2025-main-forensics-002",
                   "name": "StratoMonk_2",
-                  "path": "competitions/auvergnhack/2025/rounds/main/forensics/002-stratomonk-2",
+                  "path": "competitions/auvergn-hack-ctf/2025/rounds/main/forensics/002-stratomonk-2",
                   "slug": "002-stratomonk-2"
                 },
                 {
                   "category": "hardware",
-                  "id": "auvergnhack-2025-main-hardware-001",
+                  "id": "auvergn-hack-ctf-2025-main-hardware-001",
                   "name": "Sifaka",
-                  "path": "competitions/auvergnhack/2025/rounds/main/hardware/001-sifaka",
+                  "path": "competitions/auvergn-hack-ctf/2025/rounds/main/hardware/001-sifaka",
                   "slug": "001-sifaka"
                 },
                 {
                   "category": "hardware",
-                  "id": "auvergnhack-2025-main-hardware-002",
+                  "id": "auvergn-hack-ctf-2025-main-hardware-002",
                   "name": "Wooly",
-                  "path": "competitions/auvergnhack/2025/rounds/main/hardware/002-wooly",
+                  "path": "competitions/auvergn-hack-ctf/2025/rounds/main/hardware/002-wooly",
                   "slug": "002-wooly"
                 },
                 {
                   "category": "hardware",
-                  "id": "auvergnhack-2025-main-hardware-003",
+                  "id": "auvergn-hack-ctf-2025-main-hardware-003",
                   "name": "zitf",
-                  "path": "competitions/auvergnhack/2025/rounds/main/hardware/003-zitf",
+                  "path": "competitions/auvergn-hack-ctf/2025/rounds/main/hardware/003-zitf",
                   "slug": "003-zitf"
                 },
                 {
                   "category": "misc",
-                  "id": "auvergnhack-2025-main-misc-001",
+                  "id": "auvergn-hack-ctf-2025-main-misc-001",
                   "name": "Jungle_Resort",
-                  "path": "competitions/auvergnhack/2025/rounds/main/misc/001-jungle-resort",
+                  "path": "competitions/auvergn-hack-ctf/2025/rounds/main/misc/001-jungle-resort",
                   "slug": "001-jungle-resort"
                 },
                 {
                   "category": "misc",
-                  "id": "auvergnhack-2025-main-misc-002",
+                  "id": "auvergn-hack-ctf-2025-main-misc-002",
                   "name": "One_Liner",
-                  "path": "competitions/auvergnhack/2025/rounds/main/misc/002-one-liner",
+                  "path": "competitions/auvergn-hack-ctf/2025/rounds/main/misc/002-one-liner",
                   "slug": "002-one-liner"
                 },
                 {
                   "category": "pwn",
-                  "id": "auvergnhack-2025-main-pwn-001",
+                  "id": "auvergn-hack-ctf-2025-main-pwn-001",
                   "name": "House_of_Fruits",
-                  "path": "competitions/auvergnhack/2025/rounds/main/pwn/001-house-of-fruits",
+                  "path": "competitions/auvergn-hack-ctf/2025/rounds/main/pwn/001-house-of-fruits",
                   "slug": "001-house-of-fruits"
                 },
                 {
                   "category": "pwn",
-                  "id": "auvergnhack-2025-main-pwn-002",
+                  "id": "auvergn-hack-ctf-2025-main-pwn-002",
                   "name": "Langur",
-                  "path": "competitions/auvergnhack/2025/rounds/main/pwn/002-langur",
+                  "path": "competitions/auvergn-hack-ctf/2025/rounds/main/pwn/002-langur",
                   "slug": "002-langur"
                 },
                 {
                   "category": "rev",
-                  "id": "auvergnhack-2025-main-rev-001",
+                  "id": "auvergn-hack-ctf-2025-main-rev-001",
                   "name": "2",
-                  "path": "competitions/auvergnhack/2025/rounds/main/rev/001-2",
+                  "path": "competitions/auvergn-hack-ctf/2025/rounds/main/rev/001-2",
                   "slug": "001-2"
                 },
                 {
                   "category": "rev",
-                  "id": "auvergnhack-2025-main-rev-002",
+                  "id": "auvergn-hack-ctf-2025-main-rev-002",
                   "name": "Ape_Ocalypse",
-                  "path": "competitions/auvergnhack/2025/rounds/main/rev/002-ape-ocalypse",
+                  "path": "competitions/auvergn-hack-ctf/2025/rounds/main/rev/002-ape-ocalypse",
                   "slug": "002-ape-ocalypse"
                 },
                 {
                   "category": "rev",
-                  "id": "auvergnhack-2025-main-rev-003",
+                  "id": "auvergn-hack-ctf-2025-main-rev-003",
                   "name": "Brainless_1",
-                  "path": "competitions/auvergnhack/2025/rounds/main/rev/003-brainless-1",
+                  "path": "competitions/auvergn-hack-ctf/2025/rounds/main/rev/003-brainless-1",
                   "slug": "003-brainless-1"
                 },
                 {
                   "category": "rev",
-                  "id": "auvergnhack-2025-main-rev-004",
+                  "id": "auvergn-hack-ctf-2025-main-rev-004",
                   "name": "Driver_Licence_1",
-                  "path": "competitions/auvergnhack/2025/rounds/main/rev/004-driver-licence-1",
+                  "path": "competitions/auvergn-hack-ctf/2025/rounds/main/rev/004-driver-licence-1",
                   "slug": "004-driver-licence-1"
                 },
                 {
                   "category": "web",
-                  "id": "auvergnhack-2025-main-web-001",
+                  "id": "auvergn-hack-ctf-2025-main-web-001",
                   "name": "API_Kong",
-                  "path": "competitions/auvergnhack/2025/rounds/main/web/001-api-kong",
+                  "path": "competitions/auvergn-hack-ctf/2025/rounds/main/web/001-api-kong",
                   "slug": "001-api-kong"
                 },
                 {
                   "category": "web",
-                  "id": "auvergnhack-2025-main-web-002",
+                  "id": "auvergn-hack-ctf-2025-main-web-002",
                   "name": "Banana_Path",
-                  "path": "competitions/auvergnhack/2025/rounds/main/web/002-banana-path",
+                  "path": "competitions/auvergn-hack-ctf/2025/rounds/main/web/002-banana-path",
                   "slug": "002-banana-path"
                 },
                 {
                   "category": "web",
-                  "id": "auvergnhack-2025-main-web-003",
+                  "id": "auvergn-hack-ctf-2025-main-web-003",
                   "name": "Hacker_Hub",
-                  "path": "competitions/auvergnhack/2025/rounds/main/web/003-hacker-hub",
+                  "path": "competitions/auvergn-hack-ctf/2025/rounds/main/web/003-hacker-hub",
                   "slug": "003-hacker-hub"
                 },
                 {
                   "category": "web",
-                  "id": "auvergnhack-2025-main-web-004",
+                  "id": "auvergn-hack-ctf-2025-main-web-004",
                   "name": "Monkey_Shop",
-                  "path": "competitions/auvergnhack/2025/rounds/main/web/004-monkey-shop",
+                  "path": "competitions/auvergn-hack-ctf/2025/rounds/main/web/004-monkey-shop",
                   "slug": "004-monkey-shop"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/auvergnhack/2025/rounds/main"
+              "path": "competitions/auvergn-hack-ctf/2025/rounds/main"
             }
           ],
           "year": 2025
         }
       ],
-      "id": "auvergnhack",
+      "id": "auvergn-hack-ctf",
       "name": "Auvergnhack",
-      "path": "competitions/auvergnhack"
+      "path": "competitions/auvergn-hack-ctf"
     },
     {
       "editions": [
         {
           "divisions": [],
           "name": "CatTheQuest 2024",
-          "path": "competitions/catthequest/2024",
+          "path": "competitions/cat-the-quest-ctf/2024",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "uncategorized",
-                  "id": "catthequest-2024-main-uncategorized-001",
+                  "id": "cat-the-quest-ctf-2024-main-uncategorized-001",
                   "name": "A_Network_Trace",
-                  "path": "competitions/catthequest/2024/rounds/main/uncategorized/001-a-network-trace",
+                  "path": "competitions/cat-the-quest-ctf/2024/rounds/main/uncategorized/001-a-network-trace",
                   "slug": "001-a-network-trace"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "catthequest-2024-main-uncategorized-002",
+                  "id": "cat-the-quest-ctf-2024-main-uncategorized-002",
                   "name": "Irony",
-                  "path": "competitions/catthequest/2024/rounds/main/uncategorized/002-irony",
+                  "path": "competitions/cat-the-quest-ctf/2024/rounds/main/uncategorized/002-irony",
                   "slug": "002-irony"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "catthequest-2024-main-uncategorized-003",
+                  "id": "cat-the-quest-ctf-2024-main-uncategorized-003",
                   "name": "Jakshu",
-                  "path": "competitions/catthequest/2024/rounds/main/uncategorized/003-jakshu",
+                  "path": "competitions/cat-the-quest-ctf/2024/rounds/main/uncategorized/003-jakshu",
                   "slug": "003-jakshu"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "catthequest-2024-main-uncategorized-004",
+                  "id": "cat-the-quest-ctf-2024-main-uncategorized-004",
                   "name": "Prety_Poor_Privacy",
-                  "path": "competitions/catthequest/2024/rounds/main/uncategorized/004-prety-poor-privacy",
+                  "path": "competitions/cat-the-quest-ctf/2024/rounds/main/uncategorized/004-prety-poor-privacy",
                   "slug": "004-prety-poor-privacy"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "catthequest-2024-main-uncategorized-005",
+                  "id": "cat-the-quest-ctf-2024-main-uncategorized-005",
                   "name": "WarmUP",
-                  "path": "competitions/catthequest/2024/rounds/main/uncategorized/005-warmup",
+                  "path": "competitions/cat-the-quest-ctf/2024/rounds/main/uncategorized/005-warmup",
                   "slug": "005-warmup"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/catthequest/2024/rounds/main"
+              "path": "competitions/cat-the-quest-ctf/2024/rounds/main"
             }
           ],
           "year": 2024
         }
       ],
-      "id": "catthequest",
+      "id": "cat-the-quest-ctf",
       "name": "CatTheQuest",
-      "path": "competitions/catthequest"
+      "path": "competitions/cat-the-quest-ctf"
     },
     {
       "editions": [
         {
           "divisions": [],
           "name": "CyberZerk 2026",
-          "path": "competitions/cyberzerk/2026",
+          "path": "competitions/cyberzerk-ctf/2026",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "cyberzerk-2026-main-crypto-001",
+                  "id": "cyberzerk-ctf-2026-main-crypto-001",
                   "name": "Expense_Report",
-                  "path": "competitions/cyberzerk/2026/rounds/main/crypto/001-expense-report",
+                  "path": "competitions/cyberzerk-ctf/2026/rounds/main/crypto/001-expense-report",
                   "slug": "001-expense-report"
                 },
                 {
                   "category": "crypto",
-                  "id": "cyberzerk-2026-main-crypto-002",
+                  "id": "cyberzerk-ctf-2026-main-crypto-002",
                   "name": "Military_Encryption",
-                  "path": "competitions/cyberzerk/2026/rounds/main/crypto/002-military-encryption",
+                  "path": "competitions/cyberzerk-ctf/2026/rounds/main/crypto/002-military-encryption",
                   "slug": "002-military-encryption"
                 },
                 {
                   "category": "crypto",
-                  "id": "cyberzerk-2026-main-crypto-003",
+                  "id": "cyberzerk-ctf-2026-main-crypto-003",
                   "name": "The_CFOs_Safe",
-                  "path": "competitions/cyberzerk/2026/rounds/main/crypto/003-the-cfos-safe",
+                  "path": "competitions/cyberzerk-ctf/2026/rounds/main/crypto/003-the-cfos-safe",
                   "slug": "003-the-cfos-safe"
                 },
                 {
                   "category": "crypto",
-                  "id": "cyberzerk-2026-main-crypto-004",
+                  "id": "cyberzerk-ctf-2026-main-crypto-004",
                   "name": "The_Inner_Voice",
-                  "path": "competitions/cyberzerk/2026/rounds/main/crypto/004-the-inner-voice",
+                  "path": "competitions/cyberzerk-ctf/2026/rounds/main/crypto/004-the-inner-voice",
                   "slug": "004-the-inner-voice"
                 },
                 {
                   "category": "crypto",
-                  "id": "cyberzerk-2026-main-crypto-005",
+                  "id": "cyberzerk-ctf-2026-main-crypto-005",
                   "name": "Turnkey",
-                  "path": "competitions/cyberzerk/2026/rounds/main/crypto/005-turnkey",
+                  "path": "competitions/cyberzerk-ctf/2026/rounds/main/crypto/005-turnkey",
                   "slug": "005-turnkey"
                 },
                 {
                   "category": "forensics",
-                  "id": "cyberzerk-2026-main-forensics-001",
+                  "id": "cyberzerk-ctf-2026-main-forensics-001",
                   "name": "Calls_for_help",
-                  "path": "competitions/cyberzerk/2026/rounds/main/forensics/001-calls-for-help",
+                  "path": "competitions/cyberzerk-ctf/2026/rounds/main/forensics/001-calls-for-help",
                   "slug": "001-calls-for-help"
                 },
                 {
                   "category": "forensics",
-                  "id": "cyberzerk-2026-main-forensics-002",
+                  "id": "cyberzerk-ctf-2026-main-forensics-002",
                   "name": "Crisis_Dump",
-                  "path": "competitions/cyberzerk/2026/rounds/main/forensics/002-crisis-dump",
+                  "path": "competitions/cyberzerk-ctf/2026/rounds/main/forensics/002-crisis-dump",
                   "slug": "002-crisis-dump"
                 },
                 {
                   "category": "forensics",
-                  "id": "cyberzerk-2026-main-forensics-003",
+                  "id": "cyberzerk-ctf-2026-main-forensics-003",
                   "name": "Email_from_the_HR_Director",
-                  "path": "competitions/cyberzerk/2026/rounds/main/forensics/003-email-from-the-hr-director",
+                  "path": "competitions/cyberzerk-ctf/2026/rounds/main/forensics/003-email-from-the-hr-director",
                   "slug": "003-email-from-the-hr-director"
                 },
                 {
                   "category": "forensics",
-                  "id": "cyberzerk-2026-main-forensics-004",
+                  "id": "cyberzerk-ctf-2026-main-forensics-004",
                   "name": "Night_of_the_13th",
-                  "path": "competitions/cyberzerk/2026/rounds/main/forensics/004-night-of-the-13th",
+                  "path": "competitions/cyberzerk-ctf/2026/rounds/main/forensics/004-night-of-the-13th",
                   "slug": "004-night-of-the-13th"
                 },
                 {
                   "category": "misc",
-                  "id": "cyberzerk-2026-main-misc-001",
+                  "id": "cyberzerk-ctf-2026-main-misc-001",
                   "name": "Distress_Signal",
-                  "path": "competitions/cyberzerk/2026/rounds/main/misc/001-distress-signal",
+                  "path": "competitions/cyberzerk-ctf/2026/rounds/main/misc/001-distress-signal",
                   "slug": "001-distress-signal"
                 },
                 {
                   "category": "misc",
-                  "id": "cyberzerk-2026-main-misc-002",
+                  "id": "cyberzerk-ctf-2026-main-misc-002",
                   "name": "False_Positive",
-                  "path": "competitions/cyberzerk/2026/rounds/main/misc/002-false-positive",
+                  "path": "competitions/cyberzerk-ctf/2026/rounds/main/misc/002-false-positive",
                   "slug": "002-false-positive"
                 },
                 {
                   "category": "misc",
-                  "id": "cyberzerk-2026-main-misc-003",
+                  "id": "cyberzerk-ctf-2026-main-misc-003",
                   "name": "Social_Engineering",
-                  "path": "competitions/cyberzerk/2026/rounds/main/misc/003-social-engineering",
+                  "path": "competitions/cyberzerk-ctf/2026/rounds/main/misc/003-social-engineering",
                   "slug": "003-social-engineering"
                 },
                 {
                   "category": "misc",
-                  "id": "cyberzerk-2026-main-misc-004",
+                  "id": "cyberzerk-ctf-2026-main-misc-004",
                   "name": "The_Wellness_Minute",
-                  "path": "competitions/cyberzerk/2026/rounds/main/misc/004-the-wellness-minute",
+                  "path": "competitions/cyberzerk-ctf/2026/rounds/main/misc/004-the-wellness-minute",
                   "slug": "004-the-wellness-minute"
                 },
                 {
                   "category": "stego",
-                  "id": "cyberzerk-2026-main-stego-001",
+                  "id": "cyberzerk-ctf-2026-main-stego-001",
                   "name": "A_fake_smile",
-                  "path": "competitions/cyberzerk/2026/rounds/main/stego/001-a-fake-smile",
+                  "path": "competitions/cyberzerk-ctf/2026/rounds/main/stego/001-a-fake-smile",
                   "slug": "001-a-fake-smile"
                 },
                 {
                   "category": "stego",
-                  "id": "cyberzerk-2026-main-stego-002",
+                  "id": "cyberzerk-ctf-2026-main-stego-002",
                   "name": "Access_Badge",
-                  "path": "competitions/cyberzerk/2026/rounds/main/stego/002-access-badge",
+                  "path": "competitions/cyberzerk-ctf/2026/rounds/main/stego/002-access-badge",
                   "slug": "002-access-badge"
                 },
                 {
                   "category": "stego",
-                  "id": "cyberzerk-2026-main-stego-003",
+                  "id": "cyberzerk-ctf-2026-main-stego-003",
                   "name": "Double_Bottom",
-                  "path": "competitions/cyberzerk/2026/rounds/main/stego/003-double-bottom",
+                  "path": "competitions/cyberzerk-ctf/2026/rounds/main/stego/003-double-bottom",
                   "slug": "003-double-bottom"
                 },
                 {
                   "category": "stego",
-                  "id": "cyberzerk-2026-main-stego-004",
+                  "id": "cyberzerk-ctf-2026-main-stego-004",
                   "name": "Photo_gallery",
-                  "path": "competitions/cyberzerk/2026/rounds/main/stego/004-photo-gallery",
+                  "path": "competitions/cyberzerk-ctf/2026/rounds/main/stego/004-photo-gallery",
                   "slug": "004-photo-gallery"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/cyberzerk/2026/rounds/main"
+              "path": "competitions/cyberzerk-ctf/2026/rounds/main"
             }
           ],
           "year": 2026
         }
       ],
-      "id": "cyberzerk",
+      "id": "cyberzerk-ctf",
       "name": "CyberZerk",
-      "path": "competitions/cyberzerk"
+      "path": "competitions/cyberzerk-ctf"
     },
     {
       "editions": [
@@ -1043,510 +1043,510 @@
         {
           "divisions": [],
           "name": "ECW 2025",
-          "path": "competitions/ecw/2025",
+          "path": "competitions/ecw-ctf/2025",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "ecw-2025-qualification-crypto-001",
+                  "id": "ecw-ctf-2025-qualification-crypto-001",
                   "name": "Learning_from_errors",
-                  "path": "competitions/ecw/2025/rounds/qualification/crypto/001-learning-from-errors",
+                  "path": "competitions/ecw-ctf/2025/rounds/qualification/crypto/001-learning-from-errors",
                   "slug": "001-learning-from-errors"
                 },
                 {
                   "category": "crypto",
-                  "id": "ecw-2025-qualification-crypto-002",
+                  "id": "ecw-ctf-2025-qualification-crypto-002",
                   "name": "Mono_Poly",
-                  "path": "competitions/ecw/2025/rounds/qualification/crypto/002-mono-poly",
+                  "path": "competitions/ecw-ctf/2025/rounds/qualification/crypto/002-mono-poly",
                   "slug": "002-mono-poly"
                 },
                 {
                   "category": "crypto",
-                  "id": "ecw-2025-qualification-crypto-003",
+                  "id": "ecw-ctf-2025-qualification-crypto-003",
                   "name": "Old_proprietary_encryption",
-                  "path": "competitions/ecw/2025/rounds/qualification/crypto/003-old-proprietary-encryption",
+                  "path": "competitions/ecw-ctf/2025/rounds/qualification/crypto/003-old-proprietary-encryption",
                   "slug": "003-old-proprietary-encryption"
                 },
                 {
                   "category": "crypto",
-                  "id": "ecw-2025-qualification-crypto-004",
+                  "id": "ecw-ctf-2025-qualification-crypto-004",
                   "name": "RSAd",
-                  "path": "competitions/ecw/2025/rounds/qualification/crypto/004-rsad",
+                  "path": "competitions/ecw-ctf/2025/rounds/qualification/crypto/004-rsad",
                   "slug": "004-rsad"
                 },
                 {
                   "category": "crypto",
-                  "id": "ecw-2025-qualification-crypto-005",
+                  "id": "ecw-ctf-2025-qualification-crypto-005",
                   "name": "SHAlphabet",
-                  "path": "competitions/ecw/2025/rounds/qualification/crypto/005-shalphabet",
+                  "path": "competitions/ecw-ctf/2025/rounds/qualification/crypto/005-shalphabet",
                   "slug": "005-shalphabet"
                 },
                 {
                   "category": "crypto",
-                  "id": "ecw-2025-qualification-crypto-006",
+                  "id": "ecw-ctf-2025-qualification-crypto-006",
                   "name": "rsa_rsa_rsa",
-                  "path": "competitions/ecw/2025/rounds/qualification/crypto/006-rsa-rsa-rsa",
+                  "path": "competitions/ecw-ctf/2025/rounds/qualification/crypto/006-rsa-rsa-rsa",
                   "slug": "006-rsa-rsa-rsa"
                 },
                 {
                   "category": "forensics",
-                  "id": "ecw-2025-qualification-forensics-001",
+                  "id": "ecw-ctf-2025-qualification-forensics-001",
                   "name": "Alice_In_Rans0ml4nd",
-                  "path": "competitions/ecw/2025/rounds/qualification/forensics/001-alice-in-rans0ml4nd",
+                  "path": "competitions/ecw-ctf/2025/rounds/qualification/forensics/001-alice-in-rans0ml4nd",
                   "slug": "001-alice-in-rans0ml4nd"
                 },
                 {
                   "category": "forensics",
-                  "id": "ecw-2025-qualification-forensics-002",
+                  "id": "ecw-ctf-2025-qualification-forensics-002",
                   "name": "Clipbored",
-                  "path": "competitions/ecw/2025/rounds/qualification/forensics/002-clipbored",
+                  "path": "competitions/ecw-ctf/2025/rounds/qualification/forensics/002-clipbored",
                   "slug": "002-clipbored"
                 },
                 {
                   "category": "forensics",
-                  "id": "ecw-2025-qualification-forensics-003",
+                  "id": "ecw-ctf-2025-qualification-forensics-003",
                   "name": "Jobstacle_I",
-                  "path": "competitions/ecw/2025/rounds/qualification/forensics/003-jobstacle-i",
+                  "path": "competitions/ecw-ctf/2025/rounds/qualification/forensics/003-jobstacle-i",
                   "slug": "003-jobstacle-i"
                 },
                 {
                   "category": "misc",
-                  "id": "ecw-2025-qualification-misc-001",
+                  "id": "ecw-ctf-2025-qualification-misc-001",
                   "name": "Homemade_Keeloq_I",
-                  "path": "competitions/ecw/2025/rounds/qualification/misc/001-homemade-keeloq-i",
+                  "path": "competitions/ecw-ctf/2025/rounds/qualification/misc/001-homemade-keeloq-i",
                   "slug": "001-homemade-keeloq-i"
                 },
                 {
                   "category": "network",
-                  "id": "ecw-2025-qualification-network-001",
+                  "id": "ecw-ctf-2025-qualification-network-001",
                   "name": "White_rabbit_searching",
-                  "path": "competitions/ecw/2025/rounds/qualification/network/001-white-rabbit-searching",
+                  "path": "competitions/ecw-ctf/2025/rounds/qualification/network/001-white-rabbit-searching",
                   "slug": "001-white-rabbit-searching"
                 },
                 {
                   "category": "osint",
-                  "id": "ecw-2025-qualification-osint-001",
+                  "id": "ecw-ctf-2025-qualification-osint-001",
                   "name": "DroneGuesser_I",
-                  "path": "competitions/ecw/2025/rounds/qualification/osint/001-droneguesser-i",
+                  "path": "competitions/ecw-ctf/2025/rounds/qualification/osint/001-droneguesser-i",
                   "slug": "001-droneguesser-i"
                 },
                 {
                   "category": "osint",
-                  "id": "ecw-2025-qualification-osint-002",
+                  "id": "ecw-ctf-2025-qualification-osint-002",
                   "name": "DroneGuesser_II",
-                  "path": "competitions/ecw/2025/rounds/qualification/osint/002-droneguesser-ii",
+                  "path": "competitions/ecw-ctf/2025/rounds/qualification/osint/002-droneguesser-ii",
                   "slug": "002-droneguesser-ii"
                 },
                 {
                   "category": "osint",
-                  "id": "ecw-2025-qualification-osint-003",
+                  "id": "ecw-ctf-2025-qualification-osint-003",
                   "name": "DroneGuesser_III",
-                  "path": "competitions/ecw/2025/rounds/qualification/osint/003-droneguesser-iii",
+                  "path": "competitions/ecw-ctf/2025/rounds/qualification/osint/003-droneguesser-iii",
                   "slug": "003-droneguesser-iii"
                 },
                 {
                   "category": "osint",
-                  "id": "ecw-2025-qualification-osint-004",
+                  "id": "ecw-ctf-2025-qualification-osint-004",
                   "name": "Its_a_sign",
-                  "path": "competitions/ecw/2025/rounds/qualification/osint/004-its-a-sign",
+                  "path": "competitions/ecw-ctf/2025/rounds/qualification/osint/004-its-a-sign",
                   "slug": "004-its-a-sign"
                 },
                 {
                   "category": "osint",
-                  "id": "ecw-2025-qualification-osint-005",
+                  "id": "ecw-ctf-2025-qualification-osint-005",
                   "name": "Larrys_enigmas",
-                  "path": "competitions/ecw/2025/rounds/qualification/osint/005-larrys-enigmas",
+                  "path": "competitions/ecw-ctf/2025/rounds/qualification/osint/005-larrys-enigmas",
                   "slug": "005-larrys-enigmas"
                 },
                 {
                   "category": "osint",
-                  "id": "ecw-2025-qualification-osint-006",
+                  "id": "ecw-ctf-2025-qualification-osint-006",
                   "name": "WhosDatCat",
-                  "path": "competitions/ecw/2025/rounds/qualification/osint/006-whosdatcat",
+                  "path": "competitions/ecw-ctf/2025/rounds/qualification/osint/006-whosdatcat",
                   "slug": "006-whosdatcat"
                 },
                 {
                   "category": "rev",
-                  "id": "ecw-2025-qualification-rev-001",
+                  "id": "ecw-ctf-2025-qualification-rev-001",
                   "name": "Down_the_rabbit_hole",
-                  "path": "competitions/ecw/2025/rounds/qualification/rev/001-down-the-rabbit-hole",
+                  "path": "competitions/ecw-ctf/2025/rounds/qualification/rev/001-down-the-rabbit-hole",
                   "slug": "001-down-the-rabbit-hole"
                 },
                 {
                   "category": "rev",
-                  "id": "ecw-2025-qualification-rev-002",
+                  "id": "ecw-ctf-2025-qualification-rev-002",
                   "name": "Power_Redirect",
-                  "path": "competitions/ecw/2025/rounds/qualification/rev/002-power-redirect",
+                  "path": "competitions/ecw-ctf/2025/rounds/qualification/rev/002-power-redirect",
                   "slug": "002-power-redirect"
                 },
                 {
                   "category": "rev",
-                  "id": "ecw-2025-qualification-rev-003",
+                  "id": "ecw-ctf-2025-qualification-rev-003",
                   "name": "Sky_Seal_10",
-                  "path": "competitions/ecw/2025/rounds/qualification/rev/003-sky-seal-10",
+                  "path": "competitions/ecw-ctf/2025/rounds/qualification/rev/003-sky-seal-10",
                   "slug": "003-sky-seal-10"
                 },
                 {
                   "category": "web",
-                  "id": "ecw-2025-qualification-web-001",
+                  "id": "ecw-ctf-2025-qualification-web-001",
                   "name": "Alice_and_the_Literal_Escape",
-                  "path": "competitions/ecw/2025/rounds/qualification/web/001-alice-and-the-literal-escape",
+                  "path": "competitions/ecw-ctf/2025/rounds/qualification/web/001-alice-and-the-literal-escape",
                   "slug": "001-alice-and-the-literal-escape"
                 },
                 {
                   "category": "web",
-                  "id": "ecw-2025-qualification-web-002",
+                  "id": "ecw-ctf-2025-qualification-web-002",
                   "name": "Tacticool_Bin",
-                  "path": "competitions/ecw/2025/rounds/qualification/web/002-tacticool-bin",
+                  "path": "competitions/ecw-ctf/2025/rounds/qualification/web/002-tacticool-bin",
                   "slug": "002-tacticool-bin"
                 }
               ],
               "division_id": null,
               "id": "qualification",
               "name": "Qualifiers",
-              "path": "competitions/ecw/2025/rounds/qualification"
+              "path": "competitions/ecw-ctf/2025/rounds/qualification"
             }
           ],
           "year": 2025
         }
       ],
-      "id": "ecw",
+      "id": "ecw-ctf",
       "name": "ECW",
-      "path": "competitions/ecw"
+      "path": "competitions/ecw-ctf"
     },
     {
       "editions": [
         {
           "divisions": [],
           "name": "GCC 2024",
-          "path": "competitions/gcc/2024",
+          "path": "competitions/gcc-ctf/2024",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "blockchain",
-                  "id": "gcc-2024-main-blockchain-001",
+                  "id": "gcc-ctf-2024-main-blockchain-001",
                   "name": "First_drop",
-                  "path": "competitions/gcc/2024/rounds/main/blockchain/001-first-drop",
+                  "path": "competitions/gcc-ctf/2024/rounds/main/blockchain/001-first-drop",
                   "slug": "001-first-drop"
                 },
                 {
                   "category": "blockchain",
-                  "id": "gcc-2024-main-blockchain-002",
+                  "id": "gcc-ctf-2024-main-blockchain-002",
                   "name": "Ode",
-                  "path": "competitions/gcc/2024/rounds/main/blockchain/002-ode",
+                  "path": "competitions/gcc-ctf/2024/rounds/main/blockchain/002-ode",
                   "slug": "002-ode"
                 },
                 {
                   "category": "blockchain",
-                  "id": "gcc-2024-main-blockchain-003",
+                  "id": "gcc-ctf-2024-main-blockchain-003",
                   "name": "Pincer",
-                  "path": "competitions/gcc/2024/rounds/main/blockchain/003-pincer",
+                  "path": "competitions/gcc-ctf/2024/rounds/main/blockchain/003-pincer",
                   "slug": "003-pincer"
                 },
                 {
                   "category": "blockchain",
-                  "id": "gcc-2024-main-blockchain-004",
+                  "id": "gcc-ctf-2024-main-blockchain-004",
                   "name": "Synthatsu_katana_thief",
-                  "path": "competitions/gcc/2024/rounds/main/blockchain/004-synthatsu-katana-thief",
+                  "path": "competitions/gcc-ctf/2024/rounds/main/blockchain/004-synthatsu-katana-thief",
                   "slug": "004-synthatsu-katana-thief"
                 },
                 {
                   "category": "blockchain",
-                  "id": "gcc-2024-main-blockchain-005",
+                  "id": "gcc-ctf-2024-main-blockchain-005",
                   "name": "TOOTB",
-                  "path": "competitions/gcc/2024/rounds/main/blockchain/005-tootb",
+                  "path": "competitions/gcc-ctf/2024/rounds/main/blockchain/005-tootb",
                   "slug": "005-tootb"
                 },
                 {
                   "category": "crypto",
-                  "id": "gcc-2024-main-crypto-001",
+                  "id": "gcc-ctf-2024-main-crypto-001",
                   "name": "Elliptic",
-                  "path": "competitions/gcc/2024/rounds/main/crypto/001-elliptic",
+                  "path": "competitions/gcc-ctf/2024/rounds/main/crypto/001-elliptic",
                   "slug": "001-elliptic"
                 },
                 {
                   "category": "crypto",
-                  "id": "gcc-2024-main-crypto-002",
+                  "id": "gcc-ctf-2024-main-crypto-002",
                   "name": "GCC_News",
-                  "path": "competitions/gcc/2024/rounds/main/crypto/002-gcc-news",
+                  "path": "competitions/gcc-ctf/2024/rounds/main/crypto/002-gcc-news",
                   "slug": "002-gcc-news"
                 },
                 {
                   "category": "crypto",
-                  "id": "gcc-2024-main-crypto-003",
+                  "id": "gcc-ctf-2024-main-crypto-003",
                   "name": "SuperAES",
-                  "path": "competitions/gcc/2024/rounds/main/crypto/003-superaes",
+                  "path": "competitions/gcc-ctf/2024/rounds/main/crypto/003-superaes",
                   "slug": "003-superaes"
                 },
                 {
                   "category": "crypto",
-                  "id": "gcc-2024-main-crypto-004",
+                  "id": "gcc-ctf-2024-main-crypto-004",
                   "name": "Too_Many_Leaks",
-                  "path": "competitions/gcc/2024/rounds/main/crypto/004-too-many-leaks",
+                  "path": "competitions/gcc-ctf/2024/rounds/main/crypto/004-too-many-leaks",
                   "slug": "004-too-many-leaks"
                 },
                 {
                   "category": "forensics",
-                  "id": "gcc-2024-main-forensics-001",
+                  "id": "gcc-ctf-2024-main-forensics-001",
                   "name": "BipBipBiiip",
-                  "path": "competitions/gcc/2024/rounds/main/forensics/001-bipbipbiiip",
+                  "path": "competitions/gcc-ctf/2024/rounds/main/forensics/001-bipbipbiiip",
                   "slug": "001-bipbipbiiip"
                 },
                 {
                   "category": "forensics",
-                  "id": "gcc-2024-main-forensics-002",
+                  "id": "gcc-ctf-2024-main-forensics-002",
                   "name": "Fill_the_library",
-                  "path": "competitions/gcc/2024/rounds/main/forensics/002-fill-the-library",
+                  "path": "competitions/gcc-ctf/2024/rounds/main/forensics/002-fill-the-library",
                   "slug": "002-fill-the-library"
                 },
                 {
                   "category": "forensics",
-                  "id": "gcc-2024-main-forensics-003",
+                  "id": "gcc-ctf-2024-main-forensics-003",
                   "name": "Pretty_Links",
-                  "path": "competitions/gcc/2024/rounds/main/forensics/003-pretty-links",
+                  "path": "competitions/gcc-ctf/2024/rounds/main/forensics/003-pretty-links",
                   "slug": "003-pretty-links"
                 },
                 {
                   "category": "forensics",
-                  "id": "gcc-2024-main-forensics-004",
+                  "id": "gcc-ctf-2024-main-forensics-004",
                   "name": "Threat_analysis",
-                  "path": "competitions/gcc/2024/rounds/main/forensics/004-threat-analysis",
+                  "path": "competitions/gcc-ctf/2024/rounds/main/forensics/004-threat-analysis",
                   "slug": "004-threat-analysis"
                 },
                 {
                   "category": "misc",
-                  "id": "gcc-2024-main-misc-001",
+                  "id": "gcc-ctf-2024-main-misc-001",
                   "name": "Bad_Habit",
-                  "path": "competitions/gcc/2024/rounds/main/misc/001-bad-habit",
+                  "path": "competitions/gcc-ctf/2024/rounds/main/misc/001-bad-habit",
                   "slug": "001-bad-habit"
                 },
                 {
                   "category": "misc",
-                  "id": "gcc-2024-main-misc-002",
+                  "id": "gcc-ctf-2024-main-misc-002",
                   "name": "Diabolical_Grumpy_Analyst",
-                  "path": "competitions/gcc/2024/rounds/main/misc/002-diabolical-grumpy-analyst",
+                  "path": "competitions/gcc-ctf/2024/rounds/main/misc/002-diabolical-grumpy-analyst",
                   "slug": "002-diabolical-grumpy-analyst"
                 },
                 {
                   "category": "misc",
-                  "id": "gcc-2024-main-misc-003",
+                  "id": "gcc-ctf-2024-main-misc-003",
                   "name": "Legerdemain",
-                  "path": "competitions/gcc/2024/rounds/main/misc/003-legerdemain",
+                  "path": "competitions/gcc-ctf/2024/rounds/main/misc/003-legerdemain",
                   "slug": "003-legerdemain"
                 },
                 {
                   "category": "pwn",
-                  "id": "gcc-2024-main-pwn-001",
+                  "id": "gcc-ctf-2024-main-pwn-001",
                   "name": "Baby_bof",
-                  "path": "competitions/gcc/2024/rounds/main/pwn/001-baby-bof",
+                  "path": "competitions/gcc-ctf/2024/rounds/main/pwn/001-baby-bof",
                   "slug": "001-baby-bof"
                 },
                 {
                   "category": "pwn",
-                  "id": "gcc-2024-main-pwn-002",
+                  "id": "gcc-ctf-2024-main-pwn-002",
                   "name": "CuttinString",
-                  "path": "competitions/gcc/2024/rounds/main/pwn/002-cuttinstring",
+                  "path": "competitions/gcc-ctf/2024/rounds/main/pwn/002-cuttinstring",
                   "slug": "002-cuttinstring"
                 },
                 {
                   "category": "pwn",
-                  "id": "gcc-2024-main-pwn-003",
+                  "id": "gcc-ctf-2024-main-pwn-003",
                   "name": "Flag_Roulette",
-                  "path": "competitions/gcc/2024/rounds/main/pwn/003-flag-roulette",
+                  "path": "competitions/gcc-ctf/2024/rounds/main/pwn/003-flag-roulette",
                   "slug": "003-flag-roulette"
                 },
                 {
                   "category": "rev",
-                  "id": "gcc-2024-main-rev-001",
+                  "id": "gcc-ctf-2024-main-rev-001",
                   "name": "Array_programming_rocks",
-                  "path": "competitions/gcc/2024/rounds/main/rev/001-array-programming-rocks",
+                  "path": "competitions/gcc-ctf/2024/rounds/main/rev/001-array-programming-rocks",
                   "slug": "001-array-programming-rocks"
                 },
                 {
                   "category": "rev",
-                  "id": "gcc-2024-main-rev-002",
+                  "id": "gcc-ctf-2024-main-rev-002",
                   "name": "GCC_Chat_1_2",
-                  "path": "competitions/gcc/2024/rounds/main/rev/002-gcc-chat-1-2",
+                  "path": "competitions/gcc-ctf/2024/rounds/main/rev/002-gcc-chat-1-2",
                   "slug": "002-gcc-chat-1-2"
                 },
                 {
                   "category": "rev",
-                  "id": "gcc-2024-main-rev-003",
+                  "id": "gcc-ctf-2024-main-rev-003",
                   "name": "Warp_jump",
-                  "path": "competitions/gcc/2024/rounds/main/rev/003-warp-jump",
+                  "path": "competitions/gcc-ctf/2024/rounds/main/rev/003-warp-jump",
                   "slug": "003-warp-jump"
                 },
                 {
                   "category": "rev",
-                  "id": "gcc-2024-main-rev-004",
+                  "id": "gcc-ctf-2024-main-rev-004",
                   "name": "rAnSoM",
-                  "path": "competitions/gcc/2024/rounds/main/rev/004-ransom",
+                  "path": "competitions/gcc-ctf/2024/rounds/main/rev/004-ransom",
                   "slug": "004-ransom"
                 },
                 {
                   "category": "web",
-                  "id": "gcc-2024-main-web-001",
+                  "id": "gcc-ctf-2024-main-web-001",
                   "name": "Find_The_Compass",
-                  "path": "competitions/gcc/2024/rounds/main/web/001-find-the-compass",
+                  "path": "competitions/gcc-ctf/2024/rounds/main/web/001-find-the-compass",
                   "slug": "001-find-the-compass"
                 },
                 {
                   "category": "web",
-                  "id": "gcc-2024-main-web-002",
+                  "id": "gcc-ctf-2024-main-web-002",
                   "name": "MLWeb",
-                  "path": "competitions/gcc/2024/rounds/main/web/002-mlweb",
+                  "path": "competitions/gcc-ctf/2024/rounds/main/web/002-mlweb",
                   "slug": "002-mlweb"
                 },
                 {
                   "category": "web",
-                  "id": "gcc-2024-main-web-003",
+                  "id": "gcc-ctf-2024-main-web-003",
                   "name": "The_Genies_pwn_adventures",
-                  "path": "competitions/gcc/2024/rounds/main/web/003-the-genies-pwn-adventures",
+                  "path": "competitions/gcc-ctf/2024/rounds/main/web/003-the-genies-pwn-adventures",
                   "slug": "003-the-genies-pwn-adventures"
                 },
                 {
                   "category": "web",
-                  "id": "gcc-2024-main-web-004",
+                  "id": "gcc-ctf-2024-main-web-004",
                   "name": "The_Genies_pwn_adventures_revenge",
-                  "path": "competitions/gcc/2024/rounds/main/web/004-the-genies-pwn-adventures-revenge",
+                  "path": "competitions/gcc-ctf/2024/rounds/main/web/004-the-genies-pwn-adventures-revenge",
                   "slug": "004-the-genies-pwn-adventures-revenge"
                 },
                 {
                   "category": "web",
-                  "id": "gcc-2024-main-web-005",
+                  "id": "gcc-ctf-2024-main-web-005",
                   "name": "frenzy_flask",
-                  "path": "competitions/gcc/2024/rounds/main/web/005-frenzy-flask",
+                  "path": "competitions/gcc-ctf/2024/rounds/main/web/005-frenzy-flask",
                   "slug": "005-frenzy-flask"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/gcc/2024/rounds/main"
+              "path": "competitions/gcc-ctf/2024/rounds/main"
             }
           ],
           "year": 2024
         }
       ],
-      "id": "gcc",
+      "id": "gcc-ctf",
       "name": "GCC",
-      "path": "competitions/gcc"
+      "path": "competitions/gcc-ctf"
     },
     {
       "editions": [
         {
           "divisions": [],
           "name": "Hardware 2026",
-          "path": "competitions/hardware/2026",
+          "path": "competitions/hardware-ctf/2026",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "uncategorized",
-                  "id": "hardware-2026-main-uncategorized-001",
+                  "id": "hardware-ctf-2026-main-uncategorized-001",
                   "name": "A_Safe_BIP39_Backup",
-                  "path": "competitions/hardware/2026/rounds/main/uncategorized/001-a-safe-bip39-backup",
+                  "path": "competitions/hardware-ctf/2026/rounds/main/uncategorized/001-a-safe-bip39-backup",
                   "slug": "001-a-safe-bip39-backup"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "hardware-2026-main-uncategorized-002",
+                  "id": "hardware-ctf-2026-main-uncategorized-002",
                   "name": "A_foot_in_the_door",
-                  "path": "competitions/hardware/2026/rounds/main/uncategorized/002-a-foot-in-the-door",
+                  "path": "competitions/hardware-ctf/2026/rounds/main/uncategorized/002-a-foot-in-the-door",
                   "slug": "002-a-foot-in-the-door"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "hardware-2026-main-uncategorized-003",
+                  "id": "hardware-ctf-2026-main-uncategorized-003",
                   "name": "Authenticity_Confidentiality",
-                  "path": "competitions/hardware/2026/rounds/main/uncategorized/003-authenticity-confidentiality",
+                  "path": "competitions/hardware-ctf/2026/rounds/main/uncategorized/003-authenticity-confidentiality",
                   "slug": "003-authenticity-confidentiality"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "hardware-2026-main-uncategorized-004",
+                  "id": "hardware-ctf-2026-main-uncategorized-004",
                   "name": "CASIO_Basic_is_weird",
-                  "path": "competitions/hardware/2026/rounds/main/uncategorized/004-casio-basic-is-weird",
+                  "path": "competitions/hardware-ctf/2026/rounds/main/uncategorized/004-casio-basic-is-weird",
                   "slug": "004-casio-basic-is-weird"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "hardware-2026-main-uncategorized-005",
+                  "id": "hardware-ctf-2026-main-uncategorized-005",
                   "name": "Graph65_pwd_h_olding_strong",
-                  "path": "competitions/hardware/2026/rounds/main/uncategorized/005-graph65-pwd-h-olding-strong",
+                  "path": "competitions/hardware-ctf/2026/rounds/main/uncategorized/005-graph65-pwd-h-olding-strong",
                   "slug": "005-graph65-pwd-h-olding-strong"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "hardware-2026-main-uncategorized-006",
+                  "id": "hardware-ctf-2026-main-uncategorized-006",
                   "name": "Honey_I_Blew_Up_the_IC",
-                  "path": "competitions/hardware/2026/rounds/main/uncategorized/006-honey-i-blew-up-the-ic",
+                  "path": "competitions/hardware-ctf/2026/rounds/main/uncategorized/006-honey-i-blew-up-the-ic",
                   "slug": "006-honey-i-blew-up-the-ic"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "hardware-2026-main-uncategorized-007",
+                  "id": "hardware-ctf-2026-main-uncategorized-007",
                   "name": "MBA_Tear_at_Index",
-                  "path": "competitions/hardware/2026/rounds/main/uncategorized/007-mba-tear-at-index",
+                  "path": "competitions/hardware-ctf/2026/rounds/main/uncategorized/007-mba-tear-at-index",
                   "slug": "007-mba-tear-at-index"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "hardware-2026-main-uncategorized-008",
+                  "id": "hardware-ctf-2026-main-uncategorized-008",
                   "name": "MBA_Tear_in_Loop",
-                  "path": "competitions/hardware/2026/rounds/main/uncategorized/008-mba-tear-in-loop",
+                  "path": "competitions/hardware-ctf/2026/rounds/main/uncategorized/008-mba-tear-in-loop",
                   "slug": "008-mba-tear-in-loop"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "hardware-2026-main-uncategorized-009",
+                  "id": "hardware-ctf-2026-main-uncategorized-009",
                   "name": "Merit_Based_Auth_BF",
-                  "path": "competitions/hardware/2026/rounds/main/uncategorized/009-merit-based-auth-bf",
+                  "path": "competitions/hardware-ctf/2026/rounds/main/uncategorized/009-merit-based-auth-bf",
                   "slug": "009-merit-based-auth-bf"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "hardware-2026-main-uncategorized-010",
+                  "id": "hardware-ctf-2026-main-uncategorized-010",
                   "name": "Military_grade_crypto",
-                  "path": "competitions/hardware/2026/rounds/main/uncategorized/010-military-grade-crypto",
+                  "path": "competitions/hardware-ctf/2026/rounds/main/uncategorized/010-military-grade-crypto",
                   "slug": "010-military-grade-crypto"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "hardware-2026-main-uncategorized-011",
+                  "id": "hardware-ctf-2026-main-uncategorized-011",
                   "name": "Mini_bomb_big_trouble",
-                  "path": "competitions/hardware/2026/rounds/main/uncategorized/011-mini-bomb-big-trouble",
+                  "path": "competitions/hardware-ctf/2026/rounds/main/uncategorized/011-mini-bomb-big-trouble",
                   "slug": "011-mini-bomb-big-trouble"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "hardware-2026-main-uncategorized-012",
+                  "id": "hardware-ctf-2026-main-uncategorized-012",
                   "name": "Secure_Electronic_lock",
-                  "path": "competitions/hardware/2026/rounds/main/uncategorized/012-secure-electronic-lock",
+                  "path": "competitions/hardware-ctf/2026/rounds/main/uncategorized/012-secure-electronic-lock",
                   "slug": "012-secure-electronic-lock"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "hardware-2026-main-uncategorized-013",
+                  "id": "hardware-ctf-2026-main-uncategorized-013",
                   "name": "Security_by_Obscurity",
-                  "path": "competitions/hardware/2026/rounds/main/uncategorized/013-security-by-obscurity",
+                  "path": "competitions/hardware-ctf/2026/rounds/main/uncategorized/013-security-by-obscurity",
                   "slug": "013-security-by-obscurity"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/hardware/2026/rounds/main"
+              "path": "competitions/hardware-ctf/2026/rounds/main"
             }
           ],
           "year": 2026
         }
       ],
-      "id": "hardware",
+      "id": "hardware-ctf",
       "name": "Hardware",
-      "path": "competitions/hardware"
+      "path": "competitions/hardware-ctf"
     },
     {
       "editions": [
@@ -2417,94 +2417,94 @@
         {
           "divisions": [],
           "name": "INS'hAck 2019",
-          "path": "competitions/inshack/2019",
+          "path": "competitions/inshack-ctf/2019",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "uncategorized",
-                  "id": "inshack-2019-main-uncategorized-001",
+                  "id": "inshack-ctf-2019-main-uncategorized-001",
                   "name": "gimme-your-shell",
-                  "path": "competitions/inshack/2019/rounds/main/uncategorized/001-gimme-your-shell",
+                  "path": "competitions/inshack-ctf/2019/rounds/main/uncategorized/001-gimme-your-shell",
                   "slug": "001-gimme-your-shell"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "inshack-2019-main-uncategorized-002",
+                  "id": "inshack-ctf-2019-main-uncategorized-002",
                   "name": "intergover",
-                  "path": "competitions/inshack/2019/rounds/main/uncategorized/002-intergover",
+                  "path": "competitions/inshack-ctf/2019/rounds/main/uncategorized/002-intergover",
                   "slug": "002-intergover"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "inshack-2019-main-uncategorized-003",
+                  "id": "inshack-ctf-2019-main-uncategorized-003",
                   "name": "ropberry",
-                  "path": "competitions/inshack/2019/rounds/main/uncategorized/003-ropberry",
+                  "path": "competitions/inshack-ctf/2019/rounds/main/uncategorized/003-ropberry",
                   "slug": "003-ropberry"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "inshack-2019-main-uncategorized-004",
+                  "id": "inshack-ctf-2019-main-uncategorized-004",
                   "name": "signed_or_not_signed",
-                  "path": "competitions/inshack/2019/rounds/main/uncategorized/004-signed-or-not-signed",
+                  "path": "competitions/inshack-ctf/2019/rounds/main/uncategorized/004-signed-or-not-signed",
                   "slug": "004-signed-or-not-signed"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/inshack/2019/rounds/main"
+              "path": "competitions/inshack-ctf/2019/rounds/main"
             }
           ],
           "year": 2019
         }
       ],
-      "id": "inshack",
+      "id": "inshack-ctf",
       "name": "INS'hAck",
-      "path": "competitions/inshack"
+      "path": "competitions/inshack-ctf"
     },
     {
       "editions": [
         {
           "divisions": [],
           "name": "Ledger Donjon 2020",
-          "path": "competitions/ledgerdonjon/2020",
+          "path": "competitions/ledger-donjon-ctf/2020",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "uncategorized",
-                  "id": "ledgerdonjon-2020-main-uncategorized-001",
+                  "id": "ledger-donjon-ctf-2020-main-uncategorized-001",
                   "name": "easy-modern-cryptocomputer",
-                  "path": "competitions/ledgerdonjon/2020/rounds/main/uncategorized/001-easy-modern-cryptocomputer",
+                  "path": "competitions/ledger-donjon-ctf/2020/rounds/main/uncategorized/001-easy-modern-cryptocomputer",
                   "slug": "001-easy-modern-cryptocomputer"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "ledgerdonjon-2020-main-uncategorized-002",
+                  "id": "ledger-donjon-ctf-2020-main-uncategorized-002",
                   "name": "ghostbuster",
-                  "path": "competitions/ledgerdonjon/2020/rounds/main/uncategorized/002-ghostbuster",
+                  "path": "competitions/ledger-donjon-ctf/2020/rounds/main/uncategorized/002-ghostbuster",
                   "slug": "002-ghostbuster"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "ledgerdonjon-2020-main-uncategorized-003",
+                  "id": "ledger-donjon-ctf-2020-main-uncategorized-003",
                   "name": "hard-modern-cryptocomputer",
-                  "path": "competitions/ledgerdonjon/2020/rounds/main/uncategorized/003-hard-modern-cryptocomputer",
+                  "path": "competitions/ledger-donjon-ctf/2020/rounds/main/uncategorized/003-hard-modern-cryptocomputer",
                   "slug": "003-hard-modern-cryptocomputer"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "ledgerdonjon-2020-main-uncategorized-004",
+                  "id": "ledger-donjon-ctf-2020-main-uncategorized-004",
                   "name": "picohsm-speed-dating",
-                  "path": "competitions/ledgerdonjon/2020/rounds/main/uncategorized/004-picohsm-speed-dating",
+                  "path": "competitions/ledger-donjon-ctf/2020/rounds/main/uncategorized/004-picohsm-speed-dating",
                   "slug": "004-picohsm-speed-dating"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/ledgerdonjon/2020/rounds/main"
+              "path": "competitions/ledger-donjon-ctf/2020/rounds/main"
             }
           ],
           "year": 2020
@@ -2512,255 +2512,255 @@
         {
           "divisions": [],
           "name": "Ledger Donjon 2021",
-          "path": "competitions/ledgerdonjon/2021",
+          "path": "competitions/ledger-donjon-ctf/2021",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "ledgerdonjon-2021-main-crypto-001",
+                  "id": "ledger-donjon-ctf-2021-main-crypto-001",
                   "name": "big-spn",
-                  "path": "competitions/ledgerdonjon/2021/rounds/main/crypto/001-big-spn",
+                  "path": "competitions/ledger-donjon-ctf/2021/rounds/main/crypto/001-big-spn",
                   "slug": "001-big-spn"
                 },
                 {
                   "category": "crypto",
-                  "id": "ledgerdonjon-2021-main-crypto-002",
+                  "id": "ledger-donjon-ctf-2021-main-crypto-002",
                   "name": "brittle-little-secret",
-                  "path": "competitions/ledgerdonjon/2021/rounds/main/crypto/002-brittle-little-secret",
+                  "path": "competitions/ledger-donjon-ctf/2021/rounds/main/crypto/002-brittle-little-secret",
                   "slug": "002-brittle-little-secret"
                 },
                 {
                   "category": "crypto",
-                  "id": "ledgerdonjon-2021-main-crypto-003",
+                  "id": "ledger-donjon-ctf-2021-main-crypto-003",
                   "name": "crypto-party",
-                  "path": "competitions/ledgerdonjon/2021/rounds/main/crypto/003-crypto-party",
+                  "path": "competitions/ledger-donjon-ctf/2021/rounds/main/crypto/003-crypto-party",
                   "slug": "003-crypto-party"
                 },
                 {
                   "category": "crypto",
-                  "id": "ledgerdonjon-2021-main-crypto-004",
+                  "id": "ledger-donjon-ctf-2021-main-crypto-004",
                   "name": "fine--fine-",
-                  "path": "competitions/ledgerdonjon/2021/rounds/main/crypto/004-fine-fine",
+                  "path": "competitions/ledger-donjon-ctf/2021/rounds/main/crypto/004-fine-fine",
                   "slug": "004-fine-fine"
                 },
                 {
                   "category": "crypto",
-                  "id": "ledgerdonjon-2021-main-crypto-005",
+                  "id": "ledger-donjon-ctf-2021-main-crypto-005",
                   "name": "helliptic",
-                  "path": "competitions/ledgerdonjon/2021/rounds/main/crypto/005-helliptic",
+                  "path": "competitions/ledger-donjon-ctf/2021/rounds/main/crypto/005-helliptic",
                   "slug": "005-helliptic"
                 },
                 {
                   "category": "crypto",
-                  "id": "ledgerdonjon-2021-main-crypto-006",
+                  "id": "ledger-donjon-ctf-2021-main-crypto-006",
                   "name": "magic-otp",
-                  "path": "competitions/ledgerdonjon/2021/rounds/main/crypto/006-magic-otp",
+                  "path": "competitions/ledger-donjon-ctf/2021/rounds/main/crypto/006-magic-otp",
                   "slug": "006-magic-otp"
                 },
                 {
                   "category": "crypto",
-                  "id": "ledgerdonjon-2021-main-crypto-007",
+                  "id": "ledger-donjon-ctf-2021-main-crypto-007",
                   "name": "masked-boot",
-                  "path": "competitions/ledgerdonjon/2021/rounds/main/crypto/007-masked-boot",
+                  "path": "competitions/ledger-donjon-ctf/2021/rounds/main/crypto/007-masked-boot",
                   "slug": "007-masked-boot"
                 },
                 {
                   "category": "crypto",
-                  "id": "ledgerdonjon-2021-main-crypto-008",
+                  "id": "ledger-donjon-ctf-2021-main-crypto-008",
                   "name": "never-gonna-give",
-                  "path": "competitions/ledgerdonjon/2021/rounds/main/crypto/008-never-gonna-give",
+                  "path": "competitions/ledger-donjon-ctf/2021/rounds/main/crypto/008-never-gonna-give",
                   "slug": "008-never-gonna-give"
                 },
                 {
                   "category": "crypto",
-                  "id": "ledgerdonjon-2021-main-crypto-009",
+                  "id": "ledger-donjon-ctf-2021-main-crypto-009",
                   "name": "stellar-radiation-1",
-                  "path": "competitions/ledgerdonjon/2021/rounds/main/crypto/009-stellar-radiation-1",
+                  "path": "competitions/ledger-donjon-ctf/2021/rounds/main/crypto/009-stellar-radiation-1",
                   "slug": "009-stellar-radiation-1"
                 },
                 {
                   "category": "crypto",
-                  "id": "ledgerdonjon-2021-main-crypto-010",
+                  "id": "ledger-donjon-ctf-2021-main-crypto-010",
                   "name": "stellar-radiation-2",
-                  "path": "competitions/ledgerdonjon/2021/rounds/main/crypto/010-stellar-radiation-2",
+                  "path": "competitions/ledger-donjon-ctf/2021/rounds/main/crypto/010-stellar-radiation-2",
                   "slug": "010-stellar-radiation-2"
                 },
                 {
                   "category": "crypto",
-                  "id": "ledgerdonjon-2021-main-crypto-011",
+                  "id": "ledger-donjon-ctf-2021-main-crypto-011",
                   "name": "trusted-cloud-2",
-                  "path": "competitions/ledgerdonjon/2021/rounds/main/crypto/011-trusted-cloud-2",
+                  "path": "competitions/ledger-donjon-ctf/2021/rounds/main/crypto/011-trusted-cloud-2",
                   "slug": "011-trusted-cloud-2"
                 },
                 {
                   "category": "crypto",
-                  "id": "ledgerdonjon-2021-main-crypto-012",
+                  "id": "ledger-donjon-ctf-2021-main-crypto-012",
                   "name": "trusted-cloud-3",
-                  "path": "competitions/ledgerdonjon/2021/rounds/main/crypto/012-trusted-cloud-3",
+                  "path": "competitions/ledger-donjon-ctf/2021/rounds/main/crypto/012-trusted-cloud-3",
                   "slug": "012-trusted-cloud-3"
                 },
                 {
                   "category": "crypto",
-                  "id": "ledgerdonjon-2021-main-crypto-013",
+                  "id": "ledger-donjon-ctf-2021-main-crypto-013",
                   "name": "virtual-public-network",
-                  "path": "competitions/ledgerdonjon/2021/rounds/main/crypto/013-virtual-public-network",
+                  "path": "competitions/ledger-donjon-ctf/2021/rounds/main/crypto/013-virtual-public-network",
                   "slug": "013-virtual-public-network"
                 },
                 {
                   "category": "rev",
-                  "id": "ledgerdonjon-2021-main-rev-001",
+                  "id": "ledger-donjon-ctf-2021-main-rev-001",
                   "name": "airdrop-1",
-                  "path": "competitions/ledgerdonjon/2021/rounds/main/rev/001-airdrop-1",
+                  "path": "competitions/ledger-donjon-ctf/2021/rounds/main/rev/001-airdrop-1",
                   "slug": "001-airdrop-1"
                 },
                 {
                   "category": "rev",
-                  "id": "ledgerdonjon-2021-main-rev-002",
+                  "id": "ledger-donjon-ctf-2021-main-rev-002",
                   "name": "airdrop-2",
-                  "path": "competitions/ledgerdonjon/2021/rounds/main/rev/002-airdrop-2",
+                  "path": "competitions/ledger-donjon-ctf/2021/rounds/main/rev/002-airdrop-2",
                   "slug": "002-airdrop-2"
                 },
                 {
                   "category": "rev",
-                  "id": "ledgerdonjon-2021-main-rev-003",
+                  "id": "ledger-donjon-ctf-2021-main-rev-003",
                   "name": "braincool",
-                  "path": "competitions/ledgerdonjon/2021/rounds/main/rev/003-braincool",
+                  "path": "competitions/ledger-donjon-ctf/2021/rounds/main/rev/003-braincool",
                   "slug": "003-braincool"
                 },
                 {
                   "category": "rev",
-                  "id": "ledgerdonjon-2021-main-rev-004",
+                  "id": "ledger-donjon-ctf-2021-main-rev-004",
                   "name": "nanovm",
-                  "path": "competitions/ledgerdonjon/2021/rounds/main/rev/004-nanovm",
+                  "path": "competitions/ledger-donjon-ctf/2021/rounds/main/rev/004-nanovm",
                   "slug": "004-nanovm"
                 },
                 {
                   "category": "rev",
-                  "id": "ledgerdonjon-2021-main-rev-005",
+                  "id": "ledger-donjon-ctf-2021-main-rev-005",
                   "name": "password-xls",
-                  "path": "competitions/ledgerdonjon/2021/rounds/main/rev/005-password-xls",
+                  "path": "competitions/ledger-donjon-ctf/2021/rounds/main/rev/005-password-xls",
                   "slug": "005-password-xls"
                 },
                 {
                   "category": "rev",
-                  "id": "ledgerdonjon-2021-main-rev-006",
+                  "id": "ledger-donjon-ctf-2021-main-rev-006",
                   "name": "puzzle",
-                  "path": "competitions/ledgerdonjon/2021/rounds/main/rev/006-puzzle",
+                  "path": "competitions/ledger-donjon-ctf/2021/rounds/main/rev/006-puzzle",
                   "slug": "006-puzzle"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/ledgerdonjon/2021/rounds/main"
+              "path": "competitions/ledger-donjon-ctf/2021/rounds/main"
             }
           ],
           "year": 2021
         }
       ],
-      "id": "ledgerdonjon",
+      "id": "ledger-donjon-ctf",
       "name": "Ledger Donjon",
-      "path": "competitions/ledgerdonjon"
+      "path": "competitions/ledger-donjon-ctf"
     },
     {
       "editions": [
         {
           "divisions": [],
           "name": "Midnight Flag 2023",
-          "path": "competitions/midnightflag/2023",
+          "path": "competitions/midnightflag-ctf/2023",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "midnightflag-2023-main-crypto-001",
+                  "id": "midnightflag-ctf-2023-main-crypto-001",
                   "name": "SilentWhisper",
-                  "path": "competitions/midnightflag/2023/rounds/main/crypto/001-silentwhisper",
+                  "path": "competitions/midnightflag-ctf/2023/rounds/main/crypto/001-silentwhisper",
                   "slug": "001-silentwhisper"
                 },
                 {
                   "category": "crypto",
-                  "id": "midnightflag-2023-main-crypto-002",
+                  "id": "midnightflag-ctf-2023-main-crypto-002",
                   "name": "StrangePicture",
-                  "path": "competitions/midnightflag/2023/rounds/main/crypto/002-strangepicture",
+                  "path": "competitions/midnightflag-ctf/2023/rounds/main/crypto/002-strangepicture",
                   "slug": "002-strangepicture"
                 },
                 {
                   "category": "crypto",
-                  "id": "midnightflag-2023-main-crypto-003",
+                  "id": "midnightflag-ctf-2023-main-crypto-003",
                   "name": "m4g1c",
-                  "path": "competitions/midnightflag/2023/rounds/main/crypto/003-m4g1c",
+                  "path": "competitions/midnightflag-ctf/2023/rounds/main/crypto/003-m4g1c",
                   "slug": "003-m4g1c"
                 },
                 {
                   "category": "crypto",
-                  "id": "midnightflag-2023-main-crypto-004",
+                  "id": "midnightflag-ctf-2023-main-crypto-004",
                   "name": "zippo",
-                  "path": "competitions/midnightflag/2023/rounds/main/crypto/004-zippo",
+                  "path": "competitions/midnightflag-ctf/2023/rounds/main/crypto/004-zippo",
                   "slug": "004-zippo"
                 },
                 {
                   "category": "pwn",
-                  "id": "midnightflag-2023-main-pwn-001",
+                  "id": "midnightflag-ctf-2023-main-pwn-001",
                   "name": "babypwn",
-                  "path": "competitions/midnightflag/2023/rounds/main/pwn/001-babypwn",
+                  "path": "competitions/midnightflag-ctf/2023/rounds/main/pwn/001-babypwn",
                   "slug": "001-babypwn"
                 },
                 {
                   "category": "pwn",
-                  "id": "midnightflag-2023-main-pwn-002",
+                  "id": "midnightflag-ctf-2023-main-pwn-002",
                   "name": "c_est_con",
-                  "path": "competitions/midnightflag/2023/rounds/main/pwn/002-c-est-con",
+                  "path": "competitions/midnightflag-ctf/2023/rounds/main/pwn/002-c-est-con",
                   "slug": "002-c-est-con"
                 },
                 {
                   "category": "pwn",
-                  "id": "midnightflag-2023-main-pwn-003",
+                  "id": "midnightflag-ctf-2023-main-pwn-003",
                   "name": "tlv",
-                  "path": "competitions/midnightflag/2023/rounds/main/pwn/003-tlv",
+                  "path": "competitions/midnightflag-ctf/2023/rounds/main/pwn/003-tlv",
                   "slug": "003-tlv"
                 },
                 {
                   "category": "rev",
-                  "id": "midnightflag-2023-main-rev-001",
+                  "id": "midnightflag-ctf-2023-main-rev-001",
                   "name": "AnotherCrackMe",
-                  "path": "competitions/midnightflag/2023/rounds/main/rev/001-anothercrackme",
+                  "path": "competitions/midnightflag-ctf/2023/rounds/main/rev/001-anothercrackme",
                   "slug": "001-anothercrackme"
                 },
                 {
                   "category": "rev",
-                  "id": "midnightflag-2023-main-rev-002",
+                  "id": "midnightflag-ctf-2023-main-rev-002",
                   "name": "SBU",
-                  "path": "competitions/midnightflag/2023/rounds/main/rev/002-sbu",
+                  "path": "competitions/midnightflag-ctf/2023/rounds/main/rev/002-sbu",
                   "slug": "002-sbu"
                 },
                 {
                   "category": "rev",
-                  "id": "midnightflag-2023-main-rev-003",
+                  "id": "midnightflag-ctf-2023-main-rev-003",
                   "name": "basicgo",
-                  "path": "competitions/midnightflag/2023/rounds/main/rev/003-basicgo",
+                  "path": "competitions/midnightflag-ctf/2023/rounds/main/rev/003-basicgo",
                   "slug": "003-basicgo"
                 },
                 {
                   "category": "rev",
-                  "id": "midnightflag-2023-main-rev-004",
+                  "id": "midnightflag-ctf-2023-main-rev-004",
                   "name": "jet_logger",
-                  "path": "competitions/midnightflag/2023/rounds/main/rev/004-jet-logger",
+                  "path": "competitions/midnightflag-ctf/2023/rounds/main/rev/004-jet-logger",
                   "slug": "004-jet-logger"
                 },
                 {
                   "category": "web",
-                  "id": "midnightflag-2023-main-web-001",
+                  "id": "midnightflag-ctf-2023-main-web-001",
                   "name": "comme_dans_une_chaussette",
-                  "path": "competitions/midnightflag/2023/rounds/main/web/001-comme-dans-une-chaussette",
+                  "path": "competitions/midnightflag-ctf/2023/rounds/main/web/001-comme-dans-une-chaussette",
                   "slug": "001-comme-dans-une-chaussette"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/midnightflag/2023/rounds/main"
+              "path": "competitions/midnightflag-ctf/2023/rounds/main"
             }
           ],
           "year": 2023
@@ -2768,190 +2768,190 @@
         {
           "divisions": [],
           "name": "Midnight Flag 2024",
-          "path": "competitions/midnightflag/2024",
+          "path": "competitions/midnightflag-ctf/2024",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "midnightflag-2024-main-crypto-001",
+                  "id": "midnightflag-ctf-2024-main-crypto-001",
                   "name": "Intro_Retour_aux_sources",
-                  "path": "competitions/midnightflag/2024/rounds/main/crypto/001-intro-retour-aux-sources",
+                  "path": "competitions/midnightflag-ctf/2024/rounds/main/crypto/001-intro-retour-aux-sources",
                   "slug": "001-intro-retour-aux-sources"
                 },
                 {
                   "category": "crypto",
-                  "id": "midnightflag-2024-main-crypto-002",
+                  "id": "midnightflag-ctf-2024-main-crypto-002",
                   "name": "LetMeFeal",
-                  "path": "competitions/midnightflag/2024/rounds/main/crypto/002-letmefeal",
+                  "path": "competitions/midnightflag-ctf/2024/rounds/main/crypto/002-letmefeal",
                   "slug": "002-letmefeal"
                 },
                 {
                   "category": "crypto",
-                  "id": "midnightflag-2024-main-crypto-003",
+                  "id": "midnightflag-ctf-2024-main-crypto-003",
                   "name": "LetMeHash",
-                  "path": "competitions/midnightflag/2024/rounds/main/crypto/003-letmehash",
+                  "path": "competitions/midnightflag-ctf/2024/rounds/main/crypto/003-letmehash",
                   "slug": "003-letmehash"
                 },
                 {
                   "category": "crypto",
-                  "id": "midnightflag-2024-main-crypto-004",
+                  "id": "midnightflag-ctf-2024-main-crypto-004",
                   "name": "PolyCipher",
-                  "path": "competitions/midnightflag/2024/rounds/main/crypto/004-polycipher",
+                  "path": "competitions/midnightflag-ctf/2024/rounds/main/crypto/004-polycipher",
                   "slug": "004-polycipher"
                 },
                 {
                   "category": "forensics",
-                  "id": "midnightflag-2024-main-forensics-001",
+                  "id": "midnightflag-ctf-2024-main-forensics-001",
                   "name": "Croissanted_Part_1",
-                  "path": "competitions/midnightflag/2024/rounds/main/forensics/001-croissanted-part-1",
+                  "path": "competitions/midnightflag-ctf/2024/rounds/main/forensics/001-croissanted-part-1",
                   "slug": "001-croissanted-part-1"
                 },
                 {
                   "category": "forensics",
-                  "id": "midnightflag-2024-main-forensics-002",
+                  "id": "midnightflag-ctf-2024-main-forensics-002",
                   "name": "I_want_my_tickets_back_Etape_1_5",
-                  "path": "competitions/midnightflag/2024/rounds/main/forensics/002-i-want-my-tickets-back-etape-1-5",
+                  "path": "competitions/midnightflag-ctf/2024/rounds/main/forensics/002-i-want-my-tickets-back-etape-1-5",
                   "slug": "002-i-want-my-tickets-back-etape-1-5"
                 },
                 {
                   "category": "forensics",
-                  "id": "midnightflag-2024-main-forensics-003",
+                  "id": "midnightflag-ctf-2024-main-forensics-003",
                   "name": "Mackos",
-                  "path": "competitions/midnightflag/2024/rounds/main/forensics/003-mackos",
+                  "path": "competitions/midnightflag-ctf/2024/rounds/main/forensics/003-mackos",
                   "slug": "003-mackos"
                 },
                 {
                   "category": "forensics",
-                  "id": "midnightflag-2024-main-forensics-004",
+                  "id": "midnightflag-ctf-2024-main-forensics-004",
                   "name": "SignMyRar5",
-                  "path": "competitions/midnightflag/2024/rounds/main/forensics/004-signmyrar5",
+                  "path": "competitions/midnightflag-ctf/2024/rounds/main/forensics/004-signmyrar5",
                   "slug": "004-signmyrar5"
                 },
                 {
                   "category": "misc",
-                  "id": "midnightflag-2024-main-misc-001",
+                  "id": "midnightflag-ctf-2024-main-misc-001",
                   "name": "Script_Encoder",
-                  "path": "competitions/midnightflag/2024/rounds/main/misc/001-script-encoder",
+                  "path": "competitions/midnightflag-ctf/2024/rounds/main/misc/001-script-encoder",
                   "slug": "001-script-encoder"
                 },
                 {
                   "category": "network",
-                  "id": "midnightflag-2024-main-network-001",
+                  "id": "midnightflag-ctf-2024-main-network-001",
                   "name": "Intro_slow_and_low",
-                  "path": "competitions/midnightflag/2024/rounds/main/network/001-intro-slow-and-low",
+                  "path": "competitions/midnightflag-ctf/2024/rounds/main/network/001-intro-slow-and-low",
                   "slug": "001-intro-slow-and-low"
                 },
                 {
                   "category": "network",
-                  "id": "midnightflag-2024-main-network-002",
+                  "id": "midnightflag-ctf-2024-main-network-002",
                   "name": "Why_encoding",
-                  "path": "competitions/midnightflag/2024/rounds/main/network/002-why-encoding",
+                  "path": "competitions/midnightflag-ctf/2024/rounds/main/network/002-why-encoding",
                   "slug": "002-why-encoding"
                 },
                 {
                   "category": "network",
-                  "id": "midnightflag-2024-main-network-003",
+                  "id": "midnightflag-ctf-2024-main-network-003",
                   "name": "leak_http",
-                  "path": "competitions/midnightflag/2024/rounds/main/network/003-leak-http",
+                  "path": "competitions/midnightflag-ctf/2024/rounds/main/network/003-leak-http",
                   "slug": "003-leak-http"
                 },
                 {
                   "category": "pwn",
-                  "id": "midnightflag-2024-main-pwn-001",
+                  "id": "midnightflag-ctf-2024-main-pwn-001",
                   "name": "64kallocator",
-                  "path": "competitions/midnightflag/2024/rounds/main/pwn/001-64kallocator",
+                  "path": "competitions/midnightflag-ctf/2024/rounds/main/pwn/001-64kallocator",
                   "slug": "001-64kallocator"
                 },
                 {
                   "category": "pwn",
-                  "id": "midnightflag-2024-main-pwn-002",
+                  "id": "midnightflag-ctf-2024-main-pwn-002",
                   "name": "Budget_simulator",
-                  "path": "competitions/midnightflag/2024/rounds/main/pwn/002-budget-simulator",
+                  "path": "competitions/midnightflag-ctf/2024/rounds/main/pwn/002-budget-simulator",
                   "slug": "002-budget-simulator"
                 },
                 {
                   "category": "pwn",
-                  "id": "midnightflag-2024-main-pwn-003",
+                  "id": "midnightflag-ctf-2024-main-pwn-003",
                   "name": "Mad_Admin",
-                  "path": "competitions/midnightflag/2024/rounds/main/pwn/003-mad-admin",
+                  "path": "competitions/midnightflag-ctf/2024/rounds/main/pwn/003-mad-admin",
                   "slug": "003-mad-admin"
                 },
                 {
                   "category": "pwn",
-                  "id": "midnightflag-2024-main-pwn-004",
+                  "id": "midnightflag-ctf-2024-main-pwn-004",
                   "name": "Snake",
-                  "path": "competitions/midnightflag/2024/rounds/main/pwn/004-snake",
+                  "path": "competitions/midnightflag-ctf/2024/rounds/main/pwn/004-snake",
                   "slug": "004-snake"
                 },
                 {
                   "category": "pwn",
-                  "id": "midnightflag-2024-main-pwn-005",
+                  "id": "midnightflag-ctf-2024-main-pwn-005",
                   "name": "heapdivers",
-                  "path": "competitions/midnightflag/2024/rounds/main/pwn/005-heapdivers",
+                  "path": "competitions/midnightflag-ctf/2024/rounds/main/pwn/005-heapdivers",
                   "slug": "005-heapdivers"
                 },
                 {
                   "category": "rev",
-                  "id": "midnightflag-2024-main-rev-001",
+                  "id": "midnightflag-ctf-2024-main-rev-001",
                   "name": "Deck_Decoder",
-                  "path": "competitions/midnightflag/2024/rounds/main/rev/001-deck-decoder",
+                  "path": "competitions/midnightflag-ctf/2024/rounds/main/rev/001-deck-decoder",
                   "slug": "001-deck-decoder"
                 },
                 {
                   "category": "rev",
-                  "id": "midnightflag-2024-main-rev-002",
+                  "id": "midnightflag-ctf-2024-main-rev-002",
                   "name": "Major_Order",
-                  "path": "competitions/midnightflag/2024/rounds/main/rev/002-major-order",
+                  "path": "competitions/midnightflag-ctf/2024/rounds/main/rev/002-major-order",
                   "slug": "002-major-order"
                 },
                 {
                   "category": "rev",
-                  "id": "midnightflag-2024-main-rev-003",
+                  "id": "midnightflag-ctf-2024-main-rev-003",
                   "name": "WiiWii_en_avant_les_amis",
-                  "path": "competitions/midnightflag/2024/rounds/main/rev/003-wiiwii-en-avant-les-amis",
+                  "path": "competitions/midnightflag-ctf/2024/rounds/main/rev/003-wiiwii-en-avant-les-amis",
                   "slug": "003-wiiwii-en-avant-les-amis"
                 },
                 {
                   "category": "stego",
-                  "id": "midnightflag-2024-main-stego-001",
+                  "id": "midnightflag-ctf-2024-main-stego-001",
                   "name": "Intro_Hackin9",
-                  "path": "competitions/midnightflag/2024/rounds/main/stego/001-intro-hackin9",
+                  "path": "competitions/midnightflag-ctf/2024/rounds/main/stego/001-intro-hackin9",
                   "slug": "001-intro-hackin9"
                 },
                 {
                   "category": "stego",
-                  "id": "midnightflag-2024-main-stego-002",
+                  "id": "midnightflag-ctf-2024-main-stego-002",
                   "name": "Rapport_de_Police",
-                  "path": "competitions/midnightflag/2024/rounds/main/stego/002-rapport-de-police",
+                  "path": "competitions/midnightflag-ctf/2024/rounds/main/stego/002-rapport-de-police",
                   "slug": "002-rapport-de-police"
                 },
                 {
                   "category": "stego",
-                  "id": "midnightflag-2024-main-stego-003",
+                  "id": "midnightflag-ctf-2024-main-stego-003",
                   "name": "Silent_Hill_Part_2",
-                  "path": "competitions/midnightflag/2024/rounds/main/stego/003-silent-hill-part-2",
+                  "path": "competitions/midnightflag-ctf/2024/rounds/main/stego/003-silent-hill-part-2",
                   "slug": "003-silent-hill-part-2"
                 },
                 {
                   "category": "stego",
-                  "id": "midnightflag-2024-main-stego-004",
+                  "id": "midnightflag-ctf-2024-main-stego-004",
                   "name": "s0uS_l3s_r4d4r",
-                  "path": "competitions/midnightflag/2024/rounds/main/stego/004-s0us-l3s-r4d4r",
+                  "path": "competitions/midnightflag-ctf/2024/rounds/main/stego/004-s0us-l3s-r4d4r",
                   "slug": "004-s0us-l3s-r4d4r"
                 },
                 {
                   "category": "web",
-                  "id": "midnightflag-2024-main-web-001",
+                  "id": "midnightflag-ctf-2024-main-web-001",
                   "name": "CacheCache",
-                  "path": "competitions/midnightflag/2024/rounds/main/web/001-cachecache",
+                  "path": "competitions/midnightflag-ctf/2024/rounds/main/web/001-cachecache",
                   "slug": "001-cachecache"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/midnightflag/2024/rounds/main"
+              "path": "competitions/midnightflag-ctf/2024/rounds/main"
             }
           ],
           "year": 2024
@@ -2959,191 +2959,191 @@
         {
           "divisions": [],
           "name": "Midnight Flag 2026",
-          "path": "competitions/midnightflag/2026",
+          "path": "competitions/midnightflag-ctf/2026",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "blockchain",
-                  "id": "midnightflag-2026-main-blockchain-001",
+                  "id": "midnightflag-ctf-2026-main-blockchain-001",
                   "name": "flashy",
-                  "path": "competitions/midnightflag/2026/rounds/main/blockchain/001-flashy",
+                  "path": "competitions/midnightflag-ctf/2026/rounds/main/blockchain/001-flashy",
                   "slug": "001-flashy"
                 },
                 {
                   "category": "crypto",
-                  "id": "midnightflag-2026-main-crypto-001",
+                  "id": "midnightflag-ctf-2026-main-crypto-001",
                   "name": "Coke",
-                  "path": "competitions/midnightflag/2026/rounds/main/crypto/001-coke",
+                  "path": "competitions/midnightflag-ctf/2026/rounds/main/crypto/001-coke",
                   "slug": "001-coke"
                 },
                 {
                   "category": "crypto",
-                  "id": "midnightflag-2026-main-crypto-002",
+                  "id": "midnightflag-ctf-2026-main-crypto-002",
                   "name": "PQChat",
-                  "path": "competitions/midnightflag/2026/rounds/main/crypto/002-pqchat",
+                  "path": "competitions/midnightflag-ctf/2026/rounds/main/crypto/002-pqchat",
                   "slug": "002-pqchat"
                 },
                 {
                   "category": "crypto",
-                  "id": "midnightflag-2026-main-crypto-003",
+                  "id": "midnightflag-ctf-2026-main-crypto-003",
                   "name": "Retargeted_jets",
-                  "path": "competitions/midnightflag/2026/rounds/main/crypto/003-retargeted-jets",
+                  "path": "competitions/midnightflag-ctf/2026/rounds/main/crypto/003-retargeted-jets",
                   "slug": "003-retargeted-jets"
                 },
                 {
                   "category": "forensics",
-                  "id": "midnightflag-2026-main-forensics-001",
+                  "id": "midnightflag-ctf-2026-main-forensics-001",
                   "name": "Duke_s_DBar",
-                  "path": "competitions/midnightflag/2026/rounds/main/forensics/001-duke-s-dbar",
+                  "path": "competitions/midnightflag-ctf/2026/rounds/main/forensics/001-duke-s-dbar",
                   "slug": "001-duke-s-dbar"
                 },
                 {
                   "category": "forensics",
-                  "id": "midnightflag-2026-main-forensics-002",
+                  "id": "midnightflag-ctf-2026-main-forensics-002",
                   "name": "Until_Time",
-                  "path": "competitions/midnightflag/2026/rounds/main/forensics/002-until-time",
+                  "path": "competitions/midnightflag-ctf/2026/rounds/main/forensics/002-until-time",
                   "slug": "002-until-time"
                 },
                 {
                   "category": "misc",
-                  "id": "midnightflag-2026-main-misc-001",
+                  "id": "midnightflag-ctf-2026-main-misc-001",
                   "name": "Devil_Diagram",
-                  "path": "competitions/midnightflag/2026/rounds/main/misc/001-devil-diagram",
+                  "path": "competitions/midnightflag-ctf/2026/rounds/main/misc/001-devil-diagram",
                   "slug": "001-devil-diagram"
                 },
                 {
                   "category": "misc",
-                  "id": "midnightflag-2026-main-misc-002",
+                  "id": "midnightflag-ctf-2026-main-misc-002",
                   "name": "Mineslayer_1_2",
-                  "path": "competitions/midnightflag/2026/rounds/main/misc/002-mineslayer-1-2",
+                  "path": "competitions/midnightflag-ctf/2026/rounds/main/misc/002-mineslayer-1-2",
                   "slug": "002-mineslayer-1-2"
                 },
                 {
                   "category": "misc",
-                  "id": "midnightflag-2026-main-misc-003",
+                  "id": "midnightflag-ctf-2026-main-misc-003",
                   "name": "Mineslayer_1_2_REVENGE",
-                  "path": "competitions/midnightflag/2026/rounds/main/misc/003-mineslayer-1-2-revenge",
+                  "path": "competitions/midnightflag-ctf/2026/rounds/main/misc/003-mineslayer-1-2-revenge",
                   "slug": "003-mineslayer-1-2-revenge"
                 },
                 {
                   "category": "misc",
-                  "id": "midnightflag-2026-main-misc-004",
+                  "id": "midnightflag-ctf-2026-main-misc-004",
                   "name": "Pixels_Perfect",
-                  "path": "competitions/midnightflag/2026/rounds/main/misc/004-pixels-perfect",
+                  "path": "competitions/midnightflag-ctf/2026/rounds/main/misc/004-pixels-perfect",
                   "slug": "004-pixels-perfect"
                 },
                 {
                   "category": "misc",
-                  "id": "midnightflag-2026-main-misc-005",
+                  "id": "midnightflag-ctf-2026-main-misc-005",
                   "name": "Stegalirius_1_2",
-                  "path": "competitions/midnightflag/2026/rounds/main/misc/005-stegalirius-1-2",
+                  "path": "competitions/midnightflag-ctf/2026/rounds/main/misc/005-stegalirius-1-2",
                   "slug": "005-stegalirius-1-2"
                 },
                 {
                   "category": "misc",
-                  "id": "midnightflag-2026-main-misc-006",
+                  "id": "midnightflag-ctf-2026-main-misc-006",
                   "name": "grinning_face",
-                  "path": "competitions/midnightflag/2026/rounds/main/misc/006-grinning-face",
+                  "path": "competitions/midnightflag-ctf/2026/rounds/main/misc/006-grinning-face",
                   "slug": "006-grinning-face"
                 },
                 {
                   "category": "osint",
-                  "id": "midnightflag-2026-main-osint-001",
+                  "id": "midnightflag-ctf-2026-main-osint-001",
                   "name": "My_World",
-                  "path": "competitions/midnightflag/2026/rounds/main/osint/001-my-world",
+                  "path": "competitions/midnightflag-ctf/2026/rounds/main/osint/001-my-world",
                   "slug": "001-my-world"
                 },
                 {
                   "category": "osint",
-                  "id": "midnightflag-2026-main-osint-002",
+                  "id": "midnightflag-ctf-2026-main-osint-002",
                   "name": "Where_Was_chine",
-                  "path": "competitions/midnightflag/2026/rounds/main/osint/002-where-was-chine",
+                  "path": "competitions/midnightflag-ctf/2026/rounds/main/osint/002-where-was-chine",
                   "slug": "002-where-was-chine"
                 },
                 {
                   "category": "pwn",
-                  "id": "midnightflag-2026-main-pwn-001",
+                  "id": "midnightflag-ctf-2026-main-pwn-001",
                   "name": "Canvas_of_Fear",
-                  "path": "competitions/midnightflag/2026/rounds/main/pwn/001-canvas-of-fear",
+                  "path": "competitions/midnightflag-ctf/2026/rounds/main/pwn/001-canvas-of-fear",
                   "slug": "001-canvas-of-fear"
                 },
                 {
                   "category": "pwn",
-                  "id": "midnightflag-2026-main-pwn-002",
+                  "id": "midnightflag-ctf-2026-main-pwn-002",
                   "name": "Eyeless",
-                  "path": "competitions/midnightflag/2026/rounds/main/pwn/002-eyeless",
+                  "path": "competitions/midnightflag-ctf/2026/rounds/main/pwn/002-eyeless",
                   "slug": "002-eyeless"
                 },
                 {
                   "category": "pwn",
-                  "id": "midnightflag-2026-main-pwn-003",
+                  "id": "midnightflag-ctf-2026-main-pwn-003",
                   "name": "Revenant",
-                  "path": "competitions/midnightflag/2026/rounds/main/pwn/003-revenant",
+                  "path": "competitions/midnightflag-ctf/2026/rounds/main/pwn/003-revenant",
                   "slug": "003-revenant"
                 },
                 {
                   "category": "pwn",
-                  "id": "midnightflag-2026-main-pwn-004",
+                  "id": "midnightflag-ctf-2026-main-pwn-004",
                   "name": "heapn_te_ic",
-                  "path": "competitions/midnightflag/2026/rounds/main/pwn/004-heapn-te-ic",
+                  "path": "competitions/midnightflag-ctf/2026/rounds/main/pwn/004-heapn-te-ic",
                   "slug": "004-heapn-te-ic"
                 },
                 {
                   "category": "rev",
-                  "id": "midnightflag-2026-main-rev-001",
+                  "id": "midnightflag-ctf-2026-main-rev-001",
                   "name": "67",
-                  "path": "competitions/midnightflag/2026/rounds/main/rev/001-67",
+                  "path": "competitions/midnightflag-ctf/2026/rounds/main/rev/001-67",
                   "slug": "001-67"
                 },
                 {
                   "category": "rev",
-                  "id": "midnightflag-2026-main-rev-002",
+                  "id": "midnightflag-ctf-2026-main-rev-002",
                   "name": "Cheat_or_not_cheat",
-                  "path": "competitions/midnightflag/2026/rounds/main/rev/002-cheat-or-not-cheat",
+                  "path": "competitions/midnightflag-ctf/2026/rounds/main/rev/002-cheat-or-not-cheat",
                   "slug": "002-cheat-or-not-cheat"
                 },
                 {
                   "category": "rev",
-                  "id": "midnightflag-2026-main-rev-003",
+                  "id": "midnightflag-ctf-2026-main-rev-003",
                   "name": "Rusted_nail",
-                  "path": "competitions/midnightflag/2026/rounds/main/rev/003-rusted-nail",
+                  "path": "competitions/midnightflag-ctf/2026/rounds/main/rev/003-rusted-nail",
                   "slug": "003-rusted-nail"
                 },
                 {
                   "category": "rev",
-                  "id": "midnightflag-2026-main-rev-004",
+                  "id": "midnightflag-ctf-2026-main-rev-004",
                   "name": "cookie_manager",
-                  "path": "competitions/midnightflag/2026/rounds/main/rev/004-cookie-manager",
+                  "path": "competitions/midnightflag-ctf/2026/rounds/main/rev/004-cookie-manager",
                   "slug": "004-cookie-manager"
                 },
                 {
                   "category": "web",
-                  "id": "midnightflag-2026-main-web-001",
+                  "id": "midnightflag-ctf-2026-main-web-001",
                   "name": "Clash_Of_Flans",
-                  "path": "competitions/midnightflag/2026/rounds/main/web/001-clash-of-flans",
+                  "path": "competitions/midnightflag-ctf/2026/rounds/main/web/001-clash-of-flans",
                   "slug": "001-clash-of-flans"
                 },
                 {
                   "category": "web",
-                  "id": "midnightflag-2026-main-web-002",
+                  "id": "midnightflag-ctf-2026-main-web-002",
                   "name": "Forbidden_Script_Ritual",
-                  "path": "competitions/midnightflag/2026/rounds/main/web/002-forbidden-script-ritual",
+                  "path": "competitions/midnightflag-ctf/2026/rounds/main/web/002-forbidden-script-ritual",
                   "slug": "002-forbidden-script-ritual"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/midnightflag/2026/rounds/main"
+              "path": "competitions/midnightflag-ctf/2026/rounds/main"
             }
           ],
           "year": 2026
         }
       ],
-      "id": "midnightflag",
+      "id": "midnightflag-ctf",
       "name": "Midnight Flag",
-      "path": "competitions/midnightflag"
+      "path": "competitions/midnightflag-ctf"
     },
     {
       "editions": [
@@ -3504,201 +3504,201 @@
         {
           "divisions": [],
           "name": "Norzh 2021",
-          "path": "competitions/norzh/2021",
+          "path": "competitions/norzhctf/2021",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "rev",
-                  "id": "norzh-2021-main-rev-001",
+                  "id": "norzhctf-2021-main-rev-001",
                   "name": "Malwalker",
-                  "path": "competitions/norzh/2021/rounds/main/rev/001-malwalker",
+                  "path": "competitions/norzhctf/2021/rounds/main/rev/001-malwalker",
                   "slug": "001-malwalker"
                 },
                 {
                   "category": "rev",
-                  "id": "norzh-2021-main-rev-002",
+                  "id": "norzhctf-2021-main-rev-002",
                   "name": "SUPPLY_ME",
-                  "path": "competitions/norzh/2021/rounds/main/rev/002-supply-me",
+                  "path": "competitions/norzhctf/2021/rounds/main/rev/002-supply-me",
                   "slug": "002-supply-me"
                 },
                 {
                   "category": "rev",
-                  "id": "norzh-2021-main-rev-003",
+                  "id": "norzhctf-2021-main-rev-003",
                   "name": "Secure_Auth_v0",
-                  "path": "competitions/norzh/2021/rounds/main/rev/003-secure-auth-v0",
+                  "path": "competitions/norzhctf/2021/rounds/main/rev/003-secure-auth-v0",
                   "slug": "003-secure-auth-v0"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/norzh/2021/rounds/main"
+              "path": "competitions/norzhctf/2021/rounds/main"
             }
           ],
           "year": 2021
         }
       ],
-      "id": "norzh",
+      "id": "norzhctf",
       "name": "Norzh",
-      "path": "competitions/norzh"
+      "path": "competitions/norzhctf"
     },
     {
       "editions": [
         {
           "divisions": [],
           "name": "Nuit du Hack 2018",
-          "path": "competitions/nuitduhack/2018",
+          "path": "competitions/nuitduhack-ctf/2018",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "uncategorized",
-                  "id": "nuitduhack-2018-qualification-uncategorized-001",
+                  "id": "nuitduhack-ctf-2018-qualification-uncategorized-001",
                   "name": "BaseX",
-                  "path": "competitions/nuitduhack/2018/rounds/qualification/uncategorized/001-basex",
+                  "path": "competitions/nuitduhack-ctf/2018/rounds/qualification/uncategorized/001-basex",
                   "slug": "001-basex"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "nuitduhack-2018-qualification-uncategorized-002",
+                  "id": "nuitduhack-ctf-2018-qualification-uncategorized-002",
                   "name": "RescueShell",
-                  "path": "competitions/nuitduhack/2018/rounds/qualification/uncategorized/002-rescueshell",
+                  "path": "competitions/nuitduhack-ctf/2018/rounds/qualification/uncategorized/002-rescueshell",
                   "slug": "002-rescueshell"
                 },
                 {
                   "category": "uncategorized",
-                  "id": "nuitduhack-2018-qualification-uncategorized-003",
+                  "id": "nuitduhack-ctf-2018-qualification-uncategorized-003",
                   "name": "meereen",
-                  "path": "competitions/nuitduhack/2018/rounds/qualification/uncategorized/003-meereen",
+                  "path": "competitions/nuitduhack-ctf/2018/rounds/qualification/uncategorized/003-meereen",
                   "slug": "003-meereen"
                 }
               ],
               "division_id": null,
               "id": "qualification",
               "name": "Qualifiers",
-              "path": "competitions/nuitduhack/2018/rounds/qualification"
+              "path": "competitions/nuitduhack-ctf/2018/rounds/qualification"
             }
           ],
           "year": 2018
         }
       ],
-      "id": "nuitduhack",
+      "id": "nuitduhack-ctf",
       "name": "Nuit du Hack",
-      "path": "competitions/nuitduhack"
+      "path": "competitions/nuitduhack-ctf"
     },
     {
       "editions": [
         {
           "divisions": [],
           "name": "PwnMe 2022",
-          "path": "competitions/pwnme/2022",
+          "path": "competitions/pwnme-ctf/2022",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "pwnme-2022-main-crypto-001",
+                  "id": "pwnme-ctf-2022-main-crypto-001",
                   "name": "EncryptedCommunication",
-                  "path": "competitions/pwnme/2022/rounds/main/crypto/001-encryptedcommunication",
+                  "path": "competitions/pwnme-ctf/2022/rounds/main/crypto/001-encryptedcommunication",
                   "slug": "001-encryptedcommunication"
                 },
                 {
                   "category": "crypto",
-                  "id": "pwnme-2022-main-crypto-002",
+                  "id": "pwnme-ctf-2022-main-crypto-002",
                   "name": "ExponentialMachine",
-                  "path": "competitions/pwnme/2022/rounds/main/crypto/002-exponentialmachine",
+                  "path": "competitions/pwnme-ctf/2022/rounds/main/crypto/002-exponentialmachine",
                   "slug": "002-exponentialmachine"
                 },
                 {
                   "category": "crypto",
-                  "id": "pwnme-2022-main-crypto-003",
+                  "id": "pwnme-ctf-2022-main-crypto-003",
                   "name": "RsaMadness",
-                  "path": "competitions/pwnme/2022/rounds/main/crypto/003-rsamadness",
+                  "path": "competitions/pwnme-ctf/2022/rounds/main/crypto/003-rsamadness",
                   "slug": "003-rsamadness"
                 },
                 {
                   "category": "crypto",
-                  "id": "pwnme-2022-main-crypto-004",
+                  "id": "pwnme-ctf-2022-main-crypto-004",
                   "name": "ToBasics",
-                  "path": "competitions/pwnme/2022/rounds/main/crypto/004-tobasics",
+                  "path": "competitions/pwnme-ctf/2022/rounds/main/crypto/004-tobasics",
                   "slug": "004-tobasics"
                 },
                 {
                   "category": "pwn",
-                  "id": "pwnme-2022-main-pwn-001",
+                  "id": "pwnme-ctf-2022-main-pwn-001",
                   "name": "0x00b",
-                  "path": "competitions/pwnme/2022/rounds/main/pwn/001-0x00b",
+                  "path": "competitions/pwnme-ctf/2022/rounds/main/pwn/001-0x00b",
                   "slug": "001-0x00b"
                 },
                 {
                   "category": "pwn",
-                  "id": "pwnme-2022-main-pwn-002",
+                  "id": "pwnme-ctf-2022-main-pwn-002",
                   "name": "0xb0f",
-                  "path": "competitions/pwnme/2022/rounds/main/pwn/002-0xb0f",
+                  "path": "competitions/pwnme-ctf/2022/rounds/main/pwn/002-0xb0f",
                   "slug": "002-0xb0f"
                 },
                 {
                   "category": "pwn",
-                  "id": "pwnme-2022-main-pwn-003",
+                  "id": "pwnme-ctf-2022-main-pwn-003",
                   "name": "FreeWin",
-                  "path": "competitions/pwnme/2022/rounds/main/pwn/003-freewin",
+                  "path": "competitions/pwnme-ctf/2022/rounds/main/pwn/003-freewin",
                   "slug": "003-freewin"
                 },
                 {
                   "category": "pwn",
-                  "id": "pwnme-2022-main-pwn-004",
+                  "id": "pwnme-ctf-2022-main-pwn-004",
                   "name": "Off_the_road",
-                  "path": "competitions/pwnme/2022/rounds/main/pwn/004-off-the-road",
+                  "path": "competitions/pwnme-ctf/2022/rounds/main/pwn/004-off-the-road",
                   "slug": "004-off-the-road"
                 },
                 {
                   "category": "pwn",
-                  "id": "pwnme-2022-main-pwn-005",
+                  "id": "pwnme-ctf-2022-main-pwn-005",
                   "name": "formatter",
-                  "path": "competitions/pwnme/2022/rounds/main/pwn/005-formatter",
+                  "path": "competitions/pwnme-ctf/2022/rounds/main/pwn/005-formatter",
                   "slug": "005-formatter"
                 },
                 {
                   "category": "rev",
-                  "id": "pwnme-2022-main-rev-001",
+                  "id": "pwnme-ctf-2022-main-rev-001",
                   "name": "AttackEquationSolving",
-                  "path": "competitions/pwnme/2022/rounds/main/rev/001-attackequationsolving",
+                  "path": "competitions/pwnme-ctf/2022/rounds/main/rev/001-attackequationsolving",
                   "slug": "001-attackequationsolving"
                 },
                 {
                   "category": "rev",
-                  "id": "pwnme-2022-main-rev-002",
+                  "id": "pwnme-ctf-2022-main-rev-002",
                   "name": "Crackme",
-                  "path": "competitions/pwnme/2022/rounds/main/rev/002-crackme",
+                  "path": "competitions/pwnme-ctf/2022/rounds/main/rev/002-crackme",
                   "slug": "002-crackme"
                 },
                 {
                   "category": "rev",
-                  "id": "pwnme-2022-main-rev-003",
+                  "id": "pwnme-ctf-2022-main-rev-003",
                   "name": "Depycted",
-                  "path": "competitions/pwnme/2022/rounds/main/rev/003-depycted",
+                  "path": "competitions/pwnme-ctf/2022/rounds/main/rev/003-depycted",
                   "slug": "003-depycted"
                 },
                 {
                   "category": "rev",
-                  "id": "pwnme-2022-main-rev-004",
+                  "id": "pwnme-ctf-2022-main-rev-004",
                   "name": "Its_easy",
-                  "path": "competitions/pwnme/2022/rounds/main/rev/004-its-easy",
+                  "path": "competitions/pwnme-ctf/2022/rounds/main/rev/004-its-easy",
                   "slug": "004-its-easy"
                 },
                 {
                   "category": "rev",
-                  "id": "pwnme-2022-main-rev-005",
+                  "id": "pwnme-ctf-2022-main-rev-005",
                   "name": "Reverser_dont_like_Rustacer",
-                  "path": "competitions/pwnme/2022/rounds/main/rev/005-reverser-dont-like-rustacer",
+                  "path": "competitions/pwnme-ctf/2022/rounds/main/rev/005-reverser-dont-like-rustacer",
                   "slug": "005-reverser-dont-like-rustacer"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/pwnme/2022/rounds/main"
+              "path": "competitions/pwnme-ctf/2022/rounds/main"
             }
           ],
           "year": 2022
@@ -3706,277 +3706,277 @@
         {
           "divisions": [],
           "name": "PwnMe 2025",
-          "path": "competitions/pwnme/2025",
+          "path": "competitions/pwnme-ctf/2025",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "pwnme-2025-main-crypto-001",
+                  "id": "pwnme-ctf-2025-main-crypto-001",
                   "name": "Easy_Diffy",
-                  "path": "competitions/pwnme/2025/rounds/main/crypto/001-easy-diffy",
+                  "path": "competitions/pwnme-ctf/2025/rounds/main/crypto/001-easy-diffy",
                   "slug": "001-easy-diffy"
                 },
                 {
                   "category": "crypto",
-                  "id": "pwnme-2025-main-crypto-002",
+                  "id": "pwnme-ctf-2025-main-crypto-002",
                   "name": "Mirror_Hash",
-                  "path": "competitions/pwnme/2025/rounds/main/crypto/002-mirror-hash",
+                  "path": "competitions/pwnme-ctf/2025/rounds/main/crypto/002-mirror-hash",
                   "slug": "002-mirror-hash"
                 },
                 {
                   "category": "crypto",
-                  "id": "pwnme-2025-main-crypto-003",
+                  "id": "pwnme-ctf-2025-main-crypto-003",
                   "name": "My_BetterZED",
-                  "path": "competitions/pwnme/2025/rounds/main/crypto/003-my-betterzed",
+                  "path": "competitions/pwnme-ctf/2025/rounds/main/crypto/003-my-betterzed",
                   "slug": "003-my-betterzed"
                 },
                 {
                   "category": "crypto",
-                  "id": "pwnme-2025-main-crypto-004",
+                  "id": "pwnme-ctf-2025-main-crypto-004",
                   "name": "My_Zed",
-                  "path": "competitions/pwnme/2025/rounds/main/crypto/004-my-zed",
+                  "path": "competitions/pwnme-ctf/2025/rounds/main/crypto/004-my-zed",
                   "slug": "004-my-zed"
                 },
                 {
                   "category": "crypto",
-                  "id": "pwnme-2025-main-crypto-005",
+                  "id": "pwnme-ctf-2025-main-crypto-005",
                   "name": "Square_Power",
-                  "path": "competitions/pwnme/2025/rounds/main/crypto/005-square-power",
+                  "path": "competitions/pwnme-ctf/2025/rounds/main/crypto/005-square-power",
                   "slug": "005-square-power"
                 },
                 {
                   "category": "crypto",
-                  "id": "pwnme-2025-main-crypto-006",
+                  "id": "pwnme-ctf-2025-main-crypto-006",
                   "name": "Vending_Machine",
-                  "path": "competitions/pwnme/2025/rounds/main/crypto/006-vending-machine",
+                  "path": "competitions/pwnme-ctf/2025/rounds/main/crypto/006-vending-machine",
                   "slug": "006-vending-machine"
                 },
                 {
                   "category": "misc",
-                  "id": "pwnme-2025-main-misc-001",
+                  "id": "pwnme-ctf-2025-main-misc-001",
                   "name": "Dura_Lesc_Sed_Lesc",
-                  "path": "competitions/pwnme/2025/rounds/main/misc/001-dura-lesc-sed-lesc",
+                  "path": "competitions/pwnme-ctf/2025/rounds/main/misc/001-dura-lesc-sed-lesc",
                   "slug": "001-dura-lesc-sed-lesc"
                 },
                 {
                   "category": "misc",
-                  "id": "pwnme-2025-main-misc-002",
+                  "id": "pwnme-ctf-2025-main-misc-002",
                   "name": "Just_a_private_key",
-                  "path": "competitions/pwnme/2025/rounds/main/misc/002-just-a-private-key",
+                  "path": "competitions/pwnme-ctf/2025/rounds/main/misc/002-just-a-private-key",
                   "slug": "002-just-a-private-key"
                 },
                 {
                   "category": "misc",
-                  "id": "pwnme-2025-main-misc-003",
+                  "id": "pwnme-ctf-2025-main-misc-003",
                   "name": "Mafia_at_the_end_1",
-                  "path": "competitions/pwnme/2025/rounds/main/misc/003-mafia-at-the-end-1",
+                  "path": "competitions/pwnme-ctf/2025/rounds/main/misc/003-mafia-at-the-end-1",
                   "slug": "003-mafia-at-the-end-1"
                 },
                 {
                   "category": "misc",
-                  "id": "pwnme-2025-main-misc-004",
+                  "id": "pwnme-ctf-2025-main-misc-004",
                   "name": "Mafia_at_the_end_2",
-                  "path": "competitions/pwnme/2025/rounds/main/misc/004-mafia-at-the-end-2",
+                  "path": "competitions/pwnme-ctf/2025/rounds/main/misc/004-mafia-at-the-end-2",
                   "slug": "004-mafia-at-the-end-2"
                 },
                 {
                   "category": "misc",
-                  "id": "pwnme-2025-main-misc-005",
+                  "id": "pwnme-ctf-2025-main-misc-005",
                   "name": "Missing_Cells",
-                  "path": "competitions/pwnme/2025/rounds/main/misc/005-missing-cells",
+                  "path": "competitions/pwnme-ctf/2025/rounds/main/misc/005-missing-cells",
                   "slug": "005-missing-cells"
                 },
                 {
                   "category": "pwn",
-                  "id": "pwnme-2025-main-pwn-001",
+                  "id": "pwnme-ctf-2025-main-pwn-001",
                   "name": "Compress",
-                  "path": "competitions/pwnme/2025/rounds/main/pwn/001-compress",
+                  "path": "competitions/pwnme-ctf/2025/rounds/main/pwn/001-compress",
                   "slug": "001-compress"
                 },
                 {
                   "category": "pwn",
-                  "id": "pwnme-2025-main-pwn-002",
+                  "id": "pwnme-ctf-2025-main-pwn-002",
                   "name": "Einstein",
-                  "path": "competitions/pwnme/2025/rounds/main/pwn/002-einstein",
+                  "path": "competitions/pwnme-ctf/2025/rounds/main/pwn/002-einstein",
                   "slug": "002-einstein"
                 },
                 {
                   "category": "pwn",
-                  "id": "pwnme-2025-main-pwn-003",
+                  "id": "pwnme-ctf-2025-main-pwn-003",
                   "name": "GOT",
-                  "path": "competitions/pwnme/2025/rounds/main/pwn/003-got",
+                  "path": "competitions/pwnme-ctf/2025/rounds/main/pwn/003-got",
                   "slug": "003-got"
                 },
                 {
                   "category": "pwn",
-                  "id": "pwnme-2025-main-pwn-004",
+                  "id": "pwnme-ctf-2025-main-pwn-004",
                   "name": "Hidden_Key_Recovery",
-                  "path": "competitions/pwnme/2025/rounds/main/pwn/004-hidden-key-recovery",
+                  "path": "competitions/pwnme-ctf/2025/rounds/main/pwn/004-hidden-key-recovery",
                   "slug": "004-hidden-key-recovery"
                 },
                 {
                   "category": "pwn",
-                  "id": "pwnme-2025-main-pwn-005",
+                  "id": "pwnme-ctf-2025-main-pwn-005",
                   "name": "Holy_cow_revenge",
-                  "path": "competitions/pwnme/2025/rounds/main/pwn/005-holy-cow-revenge",
+                  "path": "competitions/pwnme-ctf/2025/rounds/main/pwn/005-holy-cow-revenge",
                   "slug": "005-holy-cow-revenge"
                 },
                 {
                   "category": "pwn",
-                  "id": "pwnme-2025-main-pwn-006",
+                  "id": "pwnme-ctf-2025-main-pwn-006",
                   "name": "Holy_cow_revenge2",
-                  "path": "competitions/pwnme/2025/rounds/main/pwn/006-holy-cow-revenge2",
+                  "path": "competitions/pwnme-ctf/2025/rounds/main/pwn/006-holy-cow-revenge2",
                   "slug": "006-holy-cow-revenge2"
                 },
                 {
                   "category": "pwn",
-                  "id": "pwnme-2025-main-pwn-007",
+                  "id": "pwnme-ctf-2025-main-pwn-007",
                   "name": "noPrint",
-                  "path": "competitions/pwnme/2025/rounds/main/pwn/007-noprint",
+                  "path": "competitions/pwnme-ctf/2025/rounds/main/pwn/007-noprint",
                   "slug": "007-noprint"
                 },
                 {
                   "category": "rev",
-                  "id": "pwnme-2025-main-rev-001",
+                  "id": "pwnme-ctf-2025-main-rev-001",
                   "name": "Back_to_the_past",
-                  "path": "competitions/pwnme/2025/rounds/main/rev/001-back-to-the-past",
+                  "path": "competitions/pwnme-ctf/2025/rounds/main/rev/001-back-to-the-past",
                   "slug": "001-back-to-the-past"
                 },
                 {
                   "category": "rev",
-                  "id": "pwnme-2025-main-rev-002",
+                  "id": "pwnme-ctf-2025-main-rev-002",
                   "name": "C4_License",
-                  "path": "competitions/pwnme/2025/rounds/main/rev/002-c4-license",
+                  "path": "competitions/pwnme-ctf/2025/rounds/main/rev/002-c4-license",
                   "slug": "002-c4-license"
                 },
                 {
                   "category": "rev",
-                  "id": "pwnme-2025-main-rev-003",
+                  "id": "pwnme-ctf-2025-main-rev-003",
                   "name": "Flattened_Vyper",
-                  "path": "competitions/pwnme/2025/rounds/main/rev/003-flattened-vyper",
+                  "path": "competitions/pwnme-ctf/2025/rounds/main/rev/003-flattened-vyper",
                   "slug": "003-flattened-vyper"
                 },
                 {
                   "category": "rev",
-                  "id": "pwnme-2025-main-rev-004",
+                  "id": "pwnme-ctf-2025-main-rev-004",
                   "name": "Mimirev",
-                  "path": "competitions/pwnme/2025/rounds/main/rev/004-mimirev",
+                  "path": "competitions/pwnme-ctf/2025/rounds/main/rev/004-mimirev",
                   "slug": "004-mimirev"
                 },
                 {
                   "category": "rev",
-                  "id": "pwnme-2025-main-rev-005",
+                  "id": "pwnme-ctf-2025-main-rev-005",
                   "name": "Super_secure_network",
-                  "path": "competitions/pwnme/2025/rounds/main/rev/005-super-secure-network",
+                  "path": "competitions/pwnme-ctf/2025/rounds/main/rev/005-super-secure-network",
                   "slug": "005-super-secure-network"
                 },
                 {
                   "category": "web",
-                  "id": "pwnme-2025-main-web-001",
+                  "id": "pwnme-ctf-2025-main-web-001",
                   "name": "A_18_years_old_bug",
-                  "path": "competitions/pwnme/2025/rounds/main/web/001-a-18-years-old-bug",
+                  "path": "competitions/pwnme-ctf/2025/rounds/main/web/001-a-18-years-old-bug",
                   "slug": "001-a-18-years-old-bug"
                 },
                 {
                   "category": "web",
-                  "id": "pwnme-2025-main-web-002",
+                  "id": "pwnme-ctf-2025-main-web-002",
                   "name": "Hack_the_bot_1",
-                  "path": "competitions/pwnme/2025/rounds/main/web/002-hack-the-bot-1",
+                  "path": "competitions/pwnme-ctf/2025/rounds/main/web/002-hack-the-bot-1",
                   "slug": "002-hack-the-bot-1"
                 },
                 {
                   "category": "web",
-                  "id": "pwnme-2025-main-web-003",
+                  "id": "pwnme-ctf-2025-main-web-003",
                   "name": "Hack_the_bot_2",
-                  "path": "competitions/pwnme/2025/rounds/main/web/003-hack-the-bot-2",
+                  "path": "competitions/pwnme-ctf/2025/rounds/main/web/003-hack-the-bot-2",
                   "slug": "003-hack-the-bot-2"
                 },
                 {
                   "category": "web",
-                  "id": "pwnme-2025-main-web-004",
+                  "id": "pwnme-ctf-2025-main-web-004",
                   "name": "ProfileEditor",
-                  "path": "competitions/pwnme/2025/rounds/main/web/004-profileeditor",
+                  "path": "competitions/pwnme-ctf/2025/rounds/main/web/004-profileeditor",
                   "slug": "004-profileeditor"
                 },
                 {
                   "category": "web",
-                  "id": "pwnme-2025-main-web-005",
+                  "id": "pwnme-ctf-2025-main-web-005",
                   "name": "Pwnshop",
-                  "path": "competitions/pwnme/2025/rounds/main/web/005-pwnshop",
+                  "path": "competitions/pwnme-ctf/2025/rounds/main/web/005-pwnshop",
                   "slug": "005-pwnshop"
                 },
                 {
                   "category": "web",
-                  "id": "pwnme-2025-main-web-006",
+                  "id": "pwnme-ctf-2025-main-web-006",
                   "name": "Say_my_name",
-                  "path": "competitions/pwnme/2025/rounds/main/web/006-say-my-name",
+                  "path": "competitions/pwnme-ctf/2025/rounds/main/web/006-say-my-name",
                   "slug": "006-say-my-name"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/pwnme/2025/rounds/main"
+              "path": "competitions/pwnme-ctf/2025/rounds/main"
             }
           ],
           "year": 2025
         }
       ],
-      "id": "pwnme",
+      "id": "pwnme-ctf",
       "name": "PwnMe",
-      "path": "competitions/pwnme"
+      "path": "competitions/pwnme-ctf"
     },
     {
       "editions": [
         {
           "divisions": [],
           "name": "Rush 2023",
-          "path": "competitions/rush/2023",
+          "path": "competitions/rush-ctf/2023",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "rush-2023-main-crypto-001",
+                  "id": "rush-ctf-2023-main-crypto-001",
                   "name": "BreakMe",
-                  "path": "competitions/rush/2023/rounds/main/crypto/001-breakme",
+                  "path": "competitions/rush-ctf/2023/rounds/main/crypto/001-breakme",
                   "slug": "001-breakme"
                 },
                 {
                   "category": "pwn",
-                  "id": "rush-2023-main-pwn-001",
+                  "id": "rush-ctf-2023-main-pwn-001",
                   "name": "onyo",
-                  "path": "competitions/rush/2023/rounds/main/pwn/001-onyo",
+                  "path": "competitions/rush-ctf/2023/rounds/main/pwn/001-onyo",
                   "slug": "001-onyo"
                 },
                 {
                   "category": "pwn",
-                  "id": "rush-2023-main-pwn-002",
+                  "id": "rush-ctf-2023-main-pwn-002",
                   "name": "poune",
-                  "path": "competitions/rush/2023/rounds/main/pwn/002-poune",
+                  "path": "competitions/rush-ctf/2023/rounds/main/pwn/002-poune",
                   "slug": "002-poune"
                 },
                 {
                   "category": "rev",
-                  "id": "rush-2023-main-rev-001",
+                  "id": "rush-ctf-2023-main-rev-001",
                   "name": "VitalikVault",
-                  "path": "competitions/rush/2023/rounds/main/rev/001-vitalikvault",
+                  "path": "competitions/rush-ctf/2023/rounds/main/rev/001-vitalikvault",
                   "slug": "001-vitalikvault"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/rush/2023/rounds/main"
+              "path": "competitions/rush-ctf/2023/rounds/main"
             }
           ],
           "year": 2023
         }
       ],
-      "id": "rush",
+      "id": "rush-ctf",
       "name": "Rush",
-      "path": "competitions/rush"
+      "path": "competitions/rush-ctf"
     },
     {
       "editions": [
@@ -4041,190 +4041,190 @@
         {
           "divisions": [],
           "name": "THCon 2021",
-          "path": "competitions/thcon/2021",
+          "path": "competitions/thcon-ctf/2021",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "thcon-2021-main-crypto-001",
+                  "id": "thcon-ctf-2021-main-crypto-001",
                   "name": "Babysign",
-                  "path": "competitions/thcon/2021/rounds/main/crypto/001-babysign",
+                  "path": "competitions/thcon-ctf/2021/rounds/main/crypto/001-babysign",
                   "slug": "001-babysign"
                 },
                 {
                   "category": "crypto",
-                  "id": "thcon-2021-main-crypto-002",
+                  "id": "thcon-ctf-2021-main-crypto-002",
                   "name": "ECDSAFE",
-                  "path": "competitions/thcon/2021/rounds/main/crypto/002-ecdsafe",
+                  "path": "competitions/thcon-ctf/2021/rounds/main/crypto/002-ecdsafe",
                   "slug": "002-ecdsafe"
                 },
                 {
                   "category": "crypto",
-                  "id": "thcon-2021-main-crypto-003",
+                  "id": "thcon-ctf-2021-main-crypto-003",
                   "name": "Kidsign",
-                  "path": "competitions/thcon/2021/rounds/main/crypto/003-kidsign",
+                  "path": "competitions/thcon-ctf/2021/rounds/main/crypto/003-kidsign",
                   "slug": "003-kidsign"
                 },
                 {
                   "category": "crypto",
-                  "id": "thcon-2021-main-crypto-004",
+                  "id": "thcon-ctf-2021-main-crypto-004",
                   "name": "My_first_one_time_pad",
-                  "path": "competitions/thcon/2021/rounds/main/crypto/004-my-first-one-time-pad",
+                  "path": "competitions/thcon-ctf/2021/rounds/main/crypto/004-my-first-one-time-pad",
                   "slug": "004-my-first-one-time-pad"
                 },
                 {
                   "category": "crypto",
-                  "id": "thcon-2021-main-crypto-005",
+                  "id": "thcon-ctf-2021-main-crypto-005",
                   "name": "Rsa_internal_attacker",
-                  "path": "competitions/thcon/2021/rounds/main/crypto/005-rsa-internal-attacker",
+                  "path": "competitions/thcon-ctf/2021/rounds/main/crypto/005-rsa-internal-attacker",
                   "slug": "005-rsa-internal-attacker"
                 },
                 {
                   "category": "crypto",
-                  "id": "thcon-2021-main-crypto-006",
+                  "id": "thcon-ctf-2021-main-crypto-006",
                   "name": "Too_old_to_sign",
-                  "path": "competitions/thcon/2021/rounds/main/crypto/006-too-old-to-sign",
+                  "path": "competitions/thcon-ctf/2021/rounds/main/crypto/006-too-old-to-sign",
                   "slug": "006-too-old-to-sign"
                 },
                 {
                   "category": "crypto",
-                  "id": "thcon-2021-main-crypto-007",
+                  "id": "thcon-ctf-2021-main-crypto-007",
                   "name": "Without_lifting_the_pencil",
-                  "path": "competitions/thcon/2021/rounds/main/crypto/007-without-lifting-the-pencil",
+                  "path": "competitions/thcon-ctf/2021/rounds/main/crypto/007-without-lifting-the-pencil",
                   "slug": "007-without-lifting-the-pencil"
                 },
                 {
                   "category": "crypto",
-                  "id": "thcon-2021-main-crypto-008",
+                  "id": "thcon-ctf-2021-main-crypto-008",
                   "name": "weebox.py",
-                  "path": "competitions/thcon/2021/rounds/main/crypto/008-weebox-py",
+                  "path": "competitions/thcon-ctf/2021/rounds/main/crypto/008-weebox-py",
                   "slug": "008-weebox-py"
                 },
                 {
                   "category": "pwn",
-                  "id": "thcon-2021-main-pwn-001",
+                  "id": "thcon-ctf-2021-main-pwn-001",
                   "name": "Babyjop",
-                  "path": "competitions/thcon/2021/rounds/main/pwn/001-babyjop",
+                  "path": "competitions/thcon-ctf/2021/rounds/main/pwn/001-babyjop",
                   "slug": "001-babyjop"
                 },
                 {
                   "category": "pwn",
-                  "id": "thcon-2021-main-pwn-002",
+                  "id": "thcon-ctf-2021-main-pwn-002",
                   "name": "Babyrop",
-                  "path": "competitions/thcon/2021/rounds/main/pwn/002-babyrop",
+                  "path": "competitions/thcon-ctf/2021/rounds/main/pwn/002-babyrop",
                   "slug": "002-babyrop"
                 },
                 {
                   "category": "pwn",
-                  "id": "thcon-2021-main-pwn-003",
+                  "id": "thcon-ctf-2021-main-pwn-003",
                   "name": "CRAPSaaS",
-                  "path": "competitions/thcon/2021/rounds/main/pwn/003-crapsaas",
+                  "path": "competitions/thcon-ctf/2021/rounds/main/pwn/003-crapsaas",
                   "slug": "003-crapsaas"
                 },
                 {
                   "category": "pwn",
-                  "id": "thcon-2021-main-pwn-004",
+                  "id": "thcon-ctf-2021-main-pwn-004",
                   "name": "Cheap_Stack",
-                  "path": "competitions/thcon/2021/rounds/main/pwn/004-cheap-stack",
+                  "path": "competitions/thcon-ctf/2021/rounds/main/pwn/004-cheap-stack",
                   "slug": "004-cheap-stack"
                 },
                 {
                   "category": "pwn",
-                  "id": "thcon-2021-main-pwn-005",
+                  "id": "thcon-ctf-2021-main-pwn-005",
                   "name": "Inception",
-                  "path": "competitions/thcon/2021/rounds/main/pwn/005-inception",
+                  "path": "competitions/thcon-ctf/2021/rounds/main/pwn/005-inception",
                   "slug": "005-inception"
                 },
                 {
                   "category": "pwn",
-                  "id": "thcon-2021-main-pwn-006",
+                  "id": "thcon-ctf-2021-main-pwn-006",
                   "name": "Tourniquet",
-                  "path": "competitions/thcon/2021/rounds/main/pwn/006-tourniquet",
+                  "path": "competitions/thcon-ctf/2021/rounds/main/pwn/006-tourniquet",
                   "slug": "006-tourniquet"
                 },
                 {
                   "category": "rev",
-                  "id": "thcon-2021-main-rev-001",
+                  "id": "thcon-ctf-2021-main-rev-001",
                   "name": "CRAPSemu",
-                  "path": "competitions/thcon/2021/rounds/main/rev/001-crapsemu",
+                  "path": "competitions/thcon-ctf/2021/rounds/main/rev/001-crapsemu",
                   "slug": "001-crapsemu"
                 },
                 {
                   "category": "rev",
-                  "id": "thcon-2021-main-rev-002",
+                  "id": "thcon-ctf-2021-main-rev-002",
                   "name": "ELF_x64_BaseJumper_CrackMe",
-                  "path": "competitions/thcon/2021/rounds/main/rev/002-elf-x64-basejumper-crackme",
+                  "path": "competitions/thcon-ctf/2021/rounds/main/rev/002-elf-x64-basejumper-crackme",
                   "slug": "002-elf-x64-basejumper-crackme"
                 },
                 {
                   "category": "rev",
-                  "id": "thcon-2021-main-rev-003",
+                  "id": "thcon-ctf-2021-main-rev-003",
                   "name": "ELF_x64_Right_on_Time",
-                  "path": "competitions/thcon/2021/rounds/main/rev/003-elf-x64-right-on-time",
+                  "path": "competitions/thcon-ctf/2021/rounds/main/rev/003-elf-x64-right-on-time",
                   "slug": "003-elf-x64-right-on-time"
                 },
                 {
                   "category": "rev",
-                  "id": "thcon-2021-main-rev-004",
+                  "id": "thcon-ctf-2021-main-rev-004",
                   "name": "Good_old_friend",
-                  "path": "competitions/thcon/2021/rounds/main/rev/004-good-old-friend",
+                  "path": "competitions/thcon-ctf/2021/rounds/main/rev/004-good-old-friend",
                   "slug": "004-good-old-friend"
                 },
                 {
                   "category": "rev",
-                  "id": "thcon-2021-main-rev-005",
+                  "id": "thcon-ctf-2021-main-rev-005",
                   "name": "Mission_Impossible",
-                  "path": "competitions/thcon/2021/rounds/main/rev/005-mission-impossible",
+                  "path": "competitions/thcon-ctf/2021/rounds/main/rev/005-mission-impossible",
                   "slug": "005-mission-impossible"
                 },
                 {
                   "category": "rev",
-                  "id": "thcon-2021-main-rev-006",
+                  "id": "thcon-ctf-2021-main-rev-006",
                   "name": "Pincrack",
-                  "path": "competitions/thcon/2021/rounds/main/rev/006-pincrack",
+                  "path": "competitions/thcon-ctf/2021/rounds/main/rev/006-pincrack",
                   "slug": "006-pincrack"
                 },
                 {
                   "category": "rev",
-                  "id": "thcon-2021-main-rev-007",
+                  "id": "thcon-ctf-2021-main-rev-007",
                   "name": "TUR-ROX-Y",
-                  "path": "competitions/thcon/2021/rounds/main/rev/007-tur-rox-y",
+                  "path": "competitions/thcon-ctf/2021/rounds/main/rev/007-tur-rox-y",
                   "slug": "007-tur-rox-y"
                 },
                 {
                   "category": "rev",
-                  "id": "thcon-2021-main-rev-008",
+                  "id": "thcon-ctf-2021-main-rev-008",
                   "name": "TUR-ROX-Z",
-                  "path": "competitions/thcon/2021/rounds/main/rev/008-tur-rox-z",
+                  "path": "competitions/thcon-ctf/2021/rounds/main/rev/008-tur-rox-z",
                   "slug": "008-tur-rox-z"
                 },
                 {
                   "category": "rev",
-                  "id": "thcon-2021-main-rev-009",
+                  "id": "thcon-ctf-2021-main-rev-009",
                   "name": "draw.per",
-                  "path": "competitions/thcon/2021/rounds/main/rev/009-draw-per",
+                  "path": "competitions/thcon-ctf/2021/rounds/main/rev/009-draw-per",
                   "slug": "009-draw-per"
                 },
                 {
                   "category": "stego",
-                  "id": "thcon-2021-main-stego-001",
+                  "id": "thcon-ctf-2021-main-stego-001",
                   "name": "dange.rous_file",
-                  "path": "competitions/thcon/2021/rounds/main/stego/001-dange-rous-file",
+                  "path": "competitions/thcon-ctf/2021/rounds/main/stego/001-dange-rous-file",
                   "slug": "001-dange-rous-file"
                 },
                 {
                   "category": "web",
-                  "id": "thcon-2021-main-web-001",
+                  "id": "thcon-ctf-2021-main-web-001",
                   "name": "Unsafe_Math",
-                  "path": "competitions/thcon/2021/rounds/main/web/001-unsafe-math",
+                  "path": "competitions/thcon-ctf/2021/rounds/main/web/001-unsafe-math",
                   "slug": "001-unsafe-math"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/thcon/2021/rounds/main"
+              "path": "competitions/thcon-ctf/2021/rounds/main"
             }
           ],
           "year": 2021
@@ -4232,120 +4232,120 @@
         {
           "divisions": [],
           "name": "THCon 2022",
-          "path": "competitions/thcon/2022",
+          "path": "competitions/thcon-ctf/2022",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "pwn",
-                  "id": "thcon-2022-main-pwn-001",
+                  "id": "thcon-ctf-2022-main-pwn-001",
                   "name": "CodeRunner2049",
-                  "path": "competitions/thcon/2022/rounds/main/pwn/001-coderunner2049",
+                  "path": "competitions/thcon-ctf/2022/rounds/main/pwn/001-coderunner2049",
                   "slug": "001-coderunner2049"
                 },
                 {
                   "category": "pwn",
-                  "id": "thcon-2022-main-pwn-002",
+                  "id": "thcon-ctf-2022-main-pwn-002",
                   "name": "Ecostorage",
-                  "path": "competitions/thcon/2022/rounds/main/pwn/002-ecostorage",
+                  "path": "competitions/thcon-ctf/2022/rounds/main/pwn/002-ecostorage",
                   "slug": "002-ecostorage"
                 },
                 {
                   "category": "pwn",
-                  "id": "thcon-2022-main-pwn-003",
+                  "id": "thcon-ctf-2022-main-pwn-003",
                   "name": "I-love-cURL",
-                  "path": "competitions/thcon/2022/rounds/main/pwn/003-i-love-curl",
+                  "path": "competitions/thcon-ctf/2022/rounds/main/pwn/003-i-love-curl",
                   "slug": "003-i-love-curl"
                 },
                 {
                   "category": "pwn",
-                  "id": "thcon-2022-main-pwn-004",
+                  "id": "thcon-ctf-2022-main-pwn-004",
                   "name": "Registration-Form",
-                  "path": "competitions/thcon/2022/rounds/main/pwn/004-registration-form",
+                  "path": "competitions/thcon-ctf/2022/rounds/main/pwn/004-registration-form",
                   "slug": "004-registration-form"
                 },
                 {
                   "category": "pwn",
-                  "id": "thcon-2022-main-pwn-005",
+                  "id": "thcon-ctf-2022-main-pwn-005",
                   "name": "Stack-101",
-                  "path": "competitions/thcon/2022/rounds/main/pwn/005-stack-101",
+                  "path": "competitions/thcon-ctf/2022/rounds/main/pwn/005-stack-101",
                   "slug": "005-stack-101"
                 },
                 {
                   "category": "pwn",
-                  "id": "thcon-2022-main-pwn-006",
+                  "id": "thcon-ctf-2022-main-pwn-006",
                   "name": "Strange-basket",
-                  "path": "competitions/thcon/2022/rounds/main/pwn/006-strange-basket",
+                  "path": "competitions/thcon-ctf/2022/rounds/main/pwn/006-strange-basket",
                   "slug": "006-strange-basket"
                 },
                 {
                   "category": "pwn",
-                  "id": "thcon-2022-main-pwn-007",
+                  "id": "thcon-ctf-2022-main-pwn-007",
                   "name": "codemov",
-                  "path": "competitions/thcon/2022/rounds/main/pwn/007-codemov",
+                  "path": "competitions/thcon-ctf/2022/rounds/main/pwn/007-codemov",
                   "slug": "007-codemov"
                 },
                 {
                   "category": "pwn",
-                  "id": "thcon-2022-main-pwn-008",
+                  "id": "thcon-ctf-2022-main-pwn-008",
                   "name": "pasn1C",
-                  "path": "competitions/thcon/2022/rounds/main/pwn/008-pasn1c",
+                  "path": "competitions/thcon-ctf/2022/rounds/main/pwn/008-pasn1c",
                   "slug": "008-pasn1c"
                 },
                 {
                   "category": "rev",
-                  "id": "thcon-2022-main-rev-001",
+                  "id": "thcon-ctf-2022-main-rev-001",
                   "name": "Android_discovery",
-                  "path": "competitions/thcon/2022/rounds/main/rev/001-android-discovery",
+                  "path": "competitions/thcon-ctf/2022/rounds/main/rev/001-android-discovery",
                   "slug": "001-android-discovery"
                 },
                 {
                   "category": "rev",
-                  "id": "thcon-2022-main-rev-002",
+                  "id": "thcon-ctf-2022-main-rev-002",
                   "name": "BasicFunRustKernel",
-                  "path": "competitions/thcon/2022/rounds/main/rev/002-basicfunrustkernel",
+                  "path": "competitions/thcon-ctf/2022/rounds/main/rev/002-basicfunrustkernel",
                   "slug": "002-basicfunrustkernel"
                 },
                 {
                   "category": "rev",
-                  "id": "thcon-2022-main-rev-003",
+                  "id": "thcon-ctf-2022-main-rev-003",
                   "name": "Freemindtronic",
-                  "path": "competitions/thcon/2022/rounds/main/rev/003-freemindtronic",
+                  "path": "competitions/thcon-ctf/2022/rounds/main/rev/003-freemindtronic",
                   "slug": "003-freemindtronic"
                 },
                 {
                   "category": "rev",
-                  "id": "thcon-2022-main-rev-004",
+                  "id": "thcon-ctf-2022-main-rev-004",
                   "name": "TUR-ROX-EYE",
-                  "path": "competitions/thcon/2022/rounds/main/rev/004-tur-rox-eye",
+                  "path": "competitions/thcon-ctf/2022/rounds/main/rev/004-tur-rox-eye",
                   "slug": "004-tur-rox-eye"
                 },
                 {
                   "category": "web",
-                  "id": "thcon-2022-main-web-001",
+                  "id": "thcon-ctf-2022-main-web-001",
                   "name": "LocalCardMaker",
-                  "path": "competitions/thcon/2022/rounds/main/web/001-localcardmaker",
+                  "path": "competitions/thcon-ctf/2022/rounds/main/web/001-localcardmaker",
                   "slug": "001-localcardmaker"
                 },
                 {
                   "category": "web",
-                  "id": "thcon-2022-main-web-002",
+                  "id": "thcon-ctf-2022-main-web-002",
                   "name": "ShareYourLife",
-                  "path": "competitions/thcon/2022/rounds/main/web/002-shareyourlife",
+                  "path": "competitions/thcon-ctf/2022/rounds/main/web/002-shareyourlife",
                   "slug": "002-shareyourlife"
                 },
                 {
                   "category": "web",
-                  "id": "thcon-2022-main-web-003",
+                  "id": "thcon-ctf-2022-main-web-003",
                   "name": "Welcome",
-                  "path": "competitions/thcon/2022/rounds/main/web/003-welcome",
+                  "path": "competitions/thcon-ctf/2022/rounds/main/web/003-welcome",
                   "slug": "003-welcome"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/thcon/2022/rounds/main"
+              "path": "competitions/thcon-ctf/2022/rounds/main"
             }
           ],
           "year": 2022
@@ -4353,127 +4353,127 @@
         {
           "divisions": [],
           "name": "THCon 2024",
-          "path": "competitions/thcon/2024",
+          "path": "competitions/thcon-ctf/2024",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "thcon-2024-main-crypto-001",
+                  "id": "thcon-ctf-2024-main-crypto-001",
                   "name": "Simplexity",
-                  "path": "competitions/thcon/2024/rounds/main/crypto/001-simplexity",
+                  "path": "competitions/thcon-ctf/2024/rounds/main/crypto/001-simplexity",
                   "slug": "001-simplexity"
                 },
                 {
                   "category": "forensics",
-                  "id": "thcon-2024-main-forensics-001",
+                  "id": "thcon-ctf-2024-main-forensics-001",
                   "name": "base64custom",
-                  "path": "competitions/thcon/2024/rounds/main/forensics/001-base64custom",
+                  "path": "competitions/thcon-ctf/2024/rounds/main/forensics/001-base64custom",
                   "slug": "001-base64custom"
                 },
                 {
                   "category": "misc",
-                  "id": "thcon-2024-main-misc-001",
+                  "id": "thcon-ctf-2024-main-misc-001",
                   "name": "AliSec",
-                  "path": "competitions/thcon/2024/rounds/main/misc/001-alisec",
+                  "path": "competitions/thcon-ctf/2024/rounds/main/misc/001-alisec",
                   "slug": "001-alisec"
                 },
                 {
                   "category": "misc",
-                  "id": "thcon-2024-main-misc-002",
+                  "id": "thcon-ctf-2024-main-misc-002",
                   "name": "PasswordGuesser",
-                  "path": "competitions/thcon/2024/rounds/main/misc/002-passwordguesser",
+                  "path": "competitions/thcon-ctf/2024/rounds/main/misc/002-passwordguesser",
                   "slug": "002-passwordguesser"
                 },
                 {
                   "category": "network",
-                  "id": "thcon-2024-main-network-001",
+                  "id": "thcon-ctf-2024-main-network-001",
                   "name": "Find_me_if_you_can",
-                  "path": "competitions/thcon/2024/rounds/main/network/001-find-me-if-you-can",
+                  "path": "competitions/thcon-ctf/2024/rounds/main/network/001-find-me-if-you-can",
                   "slug": "001-find-me-if-you-can"
                 },
                 {
                   "category": "osint",
-                  "id": "thcon-2024-main-osint-001",
+                  "id": "thcon-ctf-2024-main-osint-001",
                   "name": "Where_the_F...rench_are_they",
-                  "path": "competitions/thcon/2024/rounds/main/osint/001-where-the-f-rench-are-they",
+                  "path": "competitions/thcon-ctf/2024/rounds/main/osint/001-where-the-f-rench-are-they",
                   "slug": "001-where-the-f-rench-are-they"
                 },
                 {
                   "category": "pwn",
-                  "id": "thcon-2024-main-pwn-001",
+                  "id": "thcon-ctf-2024-main-pwn-001",
                   "name": "Cosmic_Ray",
-                  "path": "competitions/thcon/2024/rounds/main/pwn/001-cosmic-ray",
+                  "path": "competitions/thcon-ctf/2024/rounds/main/pwn/001-cosmic-ray",
                   "slug": "001-cosmic-ray"
                 },
                 {
                   "category": "pwn",
-                  "id": "thcon-2024-main-pwn-002",
+                  "id": "thcon-ctf-2024-main-pwn-002",
                   "name": "Minishell",
-                  "path": "competitions/thcon/2024/rounds/main/pwn/002-minishell",
+                  "path": "competitions/thcon-ctf/2024/rounds/main/pwn/002-minishell",
                   "slug": "002-minishell"
                 },
                 {
                   "category": "pwn",
-                  "id": "thcon-2024-main-pwn-003",
+                  "id": "thcon-ctf-2024-main-pwn-003",
                   "name": "Spacedrive",
-                  "path": "competitions/thcon/2024/rounds/main/pwn/003-spacedrive",
+                  "path": "competitions/thcon-ctf/2024/rounds/main/pwn/003-spacedrive",
                   "slug": "003-spacedrive"
                 },
                 {
                   "category": "pwn",
-                  "id": "thcon-2024-main-pwn-004",
+                  "id": "thcon-ctf-2024-main-pwn-004",
                   "name": "Spaceshop",
-                  "path": "competitions/thcon/2024/rounds/main/pwn/004-spaceshop",
+                  "path": "competitions/thcon-ctf/2024/rounds/main/pwn/004-spaceshop",
                   "slug": "004-spaceshop"
                 },
                 {
                   "category": "rev",
-                  "id": "thcon-2024-main-rev-001",
+                  "id": "thcon-ctf-2024-main-rev-001",
                   "name": "Dread_ASM_Part_1",
-                  "path": "competitions/thcon/2024/rounds/main/rev/001-dread-asm-part-1",
+                  "path": "competitions/thcon-ctf/2024/rounds/main/rev/001-dread-asm-part-1",
                   "slug": "001-dread-asm-part-1"
                 },
                 {
                   "category": "rev",
-                  "id": "thcon-2024-main-rev-002",
+                  "id": "thcon-ctf-2024-main-rev-002",
                   "name": "Dread_ASM_Part_2",
-                  "path": "competitions/thcon/2024/rounds/main/rev/002-dread-asm-part-2",
+                  "path": "competitions/thcon-ctf/2024/rounds/main/rev/002-dread-asm-part-2",
                   "slug": "002-dread-asm-part-2"
                 },
                 {
                   "category": "rev",
-                  "id": "thcon-2024-main-rev-003",
+                  "id": "thcon-ctf-2024-main-rev-003",
                   "name": "Escape_the_battlefield",
-                  "path": "competitions/thcon/2024/rounds/main/rev/003-escape-the-battlefield",
+                  "path": "competitions/thcon-ctf/2024/rounds/main/rev/003-escape-the-battlefield",
                   "slug": "003-escape-the-battlefield"
                 },
                 {
                   "category": "rev",
-                  "id": "thcon-2024-main-rev-004",
+                  "id": "thcon-ctf-2024-main-rev-004",
                   "name": "ypaka",
-                  "path": "competitions/thcon/2024/rounds/main/rev/004-ypaka",
+                  "path": "competitions/thcon-ctf/2024/rounds/main/rev/004-ypaka",
                   "slug": "004-ypaka"
                 },
                 {
                   "category": "stego",
-                  "id": "thcon-2024-main-stego-001",
+                  "id": "thcon-ctf-2024-main-stego-001",
                   "name": "Stegharmed_Part_1",
-                  "path": "competitions/thcon/2024/rounds/main/stego/001-stegharmed-part-1",
+                  "path": "competitions/thcon-ctf/2024/rounds/main/stego/001-stegharmed-part-1",
                   "slug": "001-stegharmed-part-1"
                 },
                 {
                   "category": "web",
-                  "id": "thcon-2024-main-web-001",
+                  "id": "thcon-ctf-2024-main-web-001",
                   "name": "SpaceNotes",
-                  "path": "competitions/thcon/2024/rounds/main/web/001-spacenotes",
+                  "path": "competitions/thcon-ctf/2024/rounds/main/web/001-spacenotes",
                   "slug": "001-spacenotes"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/thcon/2024/rounds/main"
+              "path": "competitions/thcon-ctf/2024/rounds/main"
             }
           ],
           "year": 2024
@@ -4481,340 +4481,340 @@
         {
           "divisions": [],
           "name": "THCon 2025",
-          "path": "competitions/thcon/2025",
+          "path": "competitions/thcon-ctf/2025",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "thcon-2025-main-crypto-001",
+                  "id": "thcon-ctf-2025-main-crypto-001",
                   "name": "Mammoths_Personnal_Slot_Machine",
-                  "path": "competitions/thcon/2025/rounds/main/crypto/001-mammoths-personnal-slot-machine",
+                  "path": "competitions/thcon-ctf/2025/rounds/main/crypto/001-mammoths-personnal-slot-machine",
                   "slug": "001-mammoths-personnal-slot-machine"
                 },
                 {
                   "category": "crypto",
-                  "id": "thcon-2025-main-crypto-002",
+                  "id": "thcon-ctf-2025-main-crypto-002",
                   "name": "OTPas_ouf",
-                  "path": "competitions/thcon/2025/rounds/main/crypto/002-otpas-ouf",
+                  "path": "competitions/thcon-ctf/2025/rounds/main/crypto/002-otpas-ouf",
                   "slug": "002-otpas-ouf"
                 },
                 {
                   "category": "forensics",
-                  "id": "thcon-2025-main-forensics-001",
+                  "id": "thcon-ctf-2025-main-forensics-001",
                   "name": "One_Click_1",
-                  "path": "competitions/thcon/2025/rounds/main/forensics/001-one-click-1",
+                  "path": "competitions/thcon-ctf/2025/rounds/main/forensics/001-one-click-1",
                   "slug": "001-one-click-1"
                 },
                 {
                   "category": "forensics",
-                  "id": "thcon-2025-main-forensics-002",
+                  "id": "thcon-ctf-2025-main-forensics-002",
                   "name": "Operation_Shadow_Leak_pt._1",
-                  "path": "competitions/thcon/2025/rounds/main/forensics/002-operation-shadow-leak-pt-1",
+                  "path": "competitions/thcon-ctf/2025/rounds/main/forensics/002-operation-shadow-leak-pt-1",
                   "slug": "002-operation-shadow-leak-pt-1"
                 },
                 {
                   "category": "pwn",
-                  "id": "thcon-2025-main-pwn-001",
+                  "id": "thcon-ctf-2025-main-pwn-001",
                   "name": "Black_Market_1",
-                  "path": "competitions/thcon/2025/rounds/main/pwn/001-black-market-1",
+                  "path": "competitions/thcon-ctf/2025/rounds/main/pwn/001-black-market-1",
                   "slug": "001-black-market-1"
                 },
                 {
                   "category": "pwn",
-                  "id": "thcon-2025-main-pwn-002",
+                  "id": "thcon-ctf-2025-main-pwn-002",
                   "name": "GoPwn",
-                  "path": "competitions/thcon/2025/rounds/main/pwn/002-gopwn",
+                  "path": "competitions/thcon-ctf/2025/rounds/main/pwn/002-gopwn",
                   "slug": "002-gopwn"
                 },
                 {
                   "category": "pwn",
-                  "id": "thcon-2025-main-pwn-003",
+                  "id": "thcon-ctf-2025-main-pwn-003",
                   "name": "PAC_diversifier_zero",
-                  "path": "competitions/thcon/2025/rounds/main/pwn/003-pac-diversifier-zero",
+                  "path": "competitions/thcon-ctf/2025/rounds/main/pwn/003-pac-diversifier-zero",
                   "slug": "003-pac-diversifier-zero"
                 },
                 {
                   "category": "pwn",
-                  "id": "thcon-2025-main-pwn-004",
+                  "id": "thcon-ctf-2025-main-pwn-004",
                   "name": "Scavenchat",
-                  "path": "competitions/thcon/2025/rounds/main/pwn/004-scavenchat",
+                  "path": "competitions/thcon-ctf/2025/rounds/main/pwn/004-scavenchat",
                   "slug": "004-scavenchat"
                 },
                 {
                   "category": "pwn",
-                  "id": "thcon-2025-main-pwn-005",
+                  "id": "thcon-ctf-2025-main-pwn-005",
                   "name": "XSStorage_1",
-                  "path": "competitions/thcon/2025/rounds/main/pwn/005-xsstorage-1",
+                  "path": "competitions/thcon-ctf/2025/rounds/main/pwn/005-xsstorage-1",
                   "slug": "005-xsstorage-1"
                 },
                 {
                   "category": "rev",
-                  "id": "thcon-2025-main-rev-001",
+                  "id": "thcon-ctf-2025-main-rev-001",
                   "name": "10_-9_mites",
-                  "path": "competitions/thcon/2025/rounds/main/rev/001-10-9-mites",
+                  "path": "competitions/thcon-ctf/2025/rounds/main/rev/001-10-9-mites",
                   "slug": "001-10-9-mites"
                 },
                 {
                   "category": "rev",
-                  "id": "thcon-2025-main-rev-002",
+                  "id": "thcon-ctf-2025-main-rev-002",
                   "name": "ZigZAuthg",
-                  "path": "competitions/thcon/2025/rounds/main/rev/002-zigzauthg",
+                  "path": "competitions/thcon-ctf/2025/rounds/main/rev/002-zigzauthg",
                   "slug": "002-zigzauthg"
                 },
                 {
                   "category": "stego",
-                  "id": "thcon-2025-main-stego-001",
+                  "id": "thcon-ctf-2025-main-stego-001",
                   "name": "Foreign_Interference_Are_they_hidding_something",
-                  "path": "competitions/thcon/2025/rounds/main/stego/001-foreign-interference-are-they-hidding-something",
+                  "path": "competitions/thcon-ctf/2025/rounds/main/stego/001-foreign-interference-are-they-hidding-something",
                   "slug": "001-foreign-interference-are-they-hidding-something"
                 },
                 {
                   "category": "stego",
-                  "id": "thcon-2025-main-stego-002",
+                  "id": "thcon-ctf-2025-main-stego-002",
                   "name": "Foreign_Interference_The_qualitys_so_bad_I_cant_hear_anything",
-                  "path": "competitions/thcon/2025/rounds/main/stego/002-foreign-interference-the-qualitys-so-bad-i-cant-hear-anything",
+                  "path": "competitions/thcon-ctf/2025/rounds/main/stego/002-foreign-interference-the-qualitys-so-bad-i-cant-hear-anything",
                   "slug": "002-foreign-interference-the-qualitys-so-bad-i-cant-hear-anything"
                 },
                 {
                   "category": "stego",
-                  "id": "thcon-2025-main-stego-003",
+                  "id": "thcon-ctf-2025-main-stego-003",
                   "name": "Silent_Transmission",
-                  "path": "competitions/thcon/2025/rounds/main/stego/003-silent-transmission",
+                  "path": "competitions/thcon-ctf/2025/rounds/main/stego/003-silent-transmission",
                   "slug": "003-silent-transmission"
                 },
                 {
                   "category": "web",
-                  "id": "thcon-2025-main-web-001",
+                  "id": "thcon-ctf-2025-main-web-001",
                   "name": "CodeBreakers_1",
-                  "path": "competitions/thcon/2025/rounds/main/web/001-codebreakers-1",
+                  "path": "competitions/thcon-ctf/2025/rounds/main/web/001-codebreakers-1",
                   "slug": "001-codebreakers-1"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/thcon/2025/rounds/main"
+              "path": "competitions/thcon-ctf/2025/rounds/main"
             }
           ],
           "year": 2025
         }
       ],
-      "id": "thcon",
+      "id": "thcon-ctf",
       "name": "THCon",
-      "path": "competitions/thcon"
+      "path": "competitions/thcon-ctf"
     },
     {
       "editions": [
         {
           "divisions": [],
           "name": "Universal 2026",
-          "path": "competitions/universal/2026",
+          "path": "competitions/universal-ctf/2026",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "universal-2026-main-crypto-001",
+                  "id": "universal-ctf-2026-main-crypto-001",
                   "name": "Bonded_Ledger",
-                  "path": "competitions/universal/2026/rounds/main/crypto/001-bonded-ledger",
+                  "path": "competitions/universal-ctf/2026/rounds/main/crypto/001-bonded-ledger",
                   "slug": "001-bonded-ledger"
                 },
                 {
                   "category": "crypto",
-                  "id": "universal-2026-main-crypto-002",
+                  "id": "universal-ctf-2026-main-crypto-002",
                   "name": "Dockside_Briefing",
-                  "path": "competitions/universal/2026/rounds/main/crypto/002-dockside-briefing",
+                  "path": "competitions/universal-ctf/2026/rounds/main/crypto/002-dockside-briefing",
                   "slug": "002-dockside-briefing"
                 },
                 {
                   "category": "crypto",
-                  "id": "universal-2026-main-crypto-003",
+                  "id": "universal-ctf-2026-main-crypto-003",
                   "name": "Transit_Seal",
-                  "path": "competitions/universal/2026/rounds/main/crypto/003-transit-seal",
+                  "path": "competitions/universal-ctf/2026/rounds/main/crypto/003-transit-seal",
                   "slug": "003-transit-seal"
                 },
                 {
                   "category": "forensics",
-                  "id": "universal-2026-main-forensics-001",
+                  "id": "universal-ctf-2026-main-forensics-001",
                   "name": "Carrier_Lock",
-                  "path": "competitions/universal/2026/rounds/main/forensics/001-carrier-lock",
+                  "path": "competitions/universal-ctf/2026/rounds/main/forensics/001-carrier-lock",
                   "slug": "001-carrier-lock"
                 },
                 {
                   "category": "forensics",
-                  "id": "universal-2026-main-forensics-002",
+                  "id": "universal-ctf-2026-main-forensics-002",
                   "name": "Dead_Reckoning",
-                  "path": "competitions/universal/2026/rounds/main/forensics/002-dead-reckoning",
+                  "path": "competitions/universal-ctf/2026/rounds/main/forensics/002-dead-reckoning",
                   "slug": "002-dead-reckoning"
                 },
                 {
                   "category": "forensics",
-                  "id": "universal-2026-main-forensics-003",
+                  "id": "universal-ctf-2026-main-forensics-003",
                   "name": "Familiar_Language",
-                  "path": "competitions/universal/2026/rounds/main/forensics/003-familiar-language",
+                  "path": "competitions/universal-ctf/2026/rounds/main/forensics/003-familiar-language",
                   "slug": "003-familiar-language"
                 },
                 {
                   "category": "forensics",
-                  "id": "universal-2026-main-forensics-004",
+                  "id": "universal-ctf-2026-main-forensics-004",
                   "name": "Occultation_Window",
-                  "path": "competitions/universal/2026/rounds/main/forensics/004-occultation-window",
+                  "path": "competitions/universal-ctf/2026/rounds/main/forensics/004-occultation-window",
                   "slug": "004-occultation-window"
                 },
                 {
                   "category": "forensics",
-                  "id": "universal-2026-main-forensics-005",
+                  "id": "universal-ctf-2026-main-forensics-005",
                   "name": "Paper_Jam",
-                  "path": "competitions/universal/2026/rounds/main/forensics/005-paper-jam",
+                  "path": "competitions/universal-ctf/2026/rounds/main/forensics/005-paper-jam",
                   "slug": "005-paper-jam"
                 },
                 {
                   "category": "forensics",
-                  "id": "universal-2026-main-forensics-006",
+                  "id": "universal-ctf-2026-main-forensics-006",
                   "name": "Quiet_Twin",
-                  "path": "competitions/universal/2026/rounds/main/forensics/006-quiet-twin",
+                  "path": "competitions/universal-ctf/2026/rounds/main/forensics/006-quiet-twin",
                   "slug": "006-quiet-twin"
                 },
                 {
                   "category": "osint",
-                  "id": "universal-2026-main-osint-001",
+                  "id": "universal-ctf-2026-main-osint-001",
                   "name": "Earthling_887",
-                  "path": "competitions/universal/2026/rounds/main/osint/001-earthling-887",
+                  "path": "competitions/universal-ctf/2026/rounds/main/osint/001-earthling-887",
                   "slug": "001-earthling-887"
                 },
                 {
                   "category": "osint",
-                  "id": "universal-2026-main-osint-002",
+                  "id": "universal-ctf-2026-main-osint-002",
                   "name": "Echo_from_the_past_secret_meeting",
-                  "path": "competitions/universal/2026/rounds/main/osint/002-echo-from-the-past-secret-meeting",
+                  "path": "competitions/universal-ctf/2026/rounds/main/osint/002-echo-from-the-past-secret-meeting",
                   "slug": "002-echo-from-the-past-secret-meeting"
                 },
                 {
                   "category": "osint",
-                  "id": "universal-2026-main-osint-003",
+                  "id": "universal-ctf-2026-main-osint-003",
                   "name": "Fire_in_the_Sky",
-                  "path": "competitions/universal/2026/rounds/main/osint/003-fire-in-the-sky",
+                  "path": "competitions/universal-ctf/2026/rounds/main/osint/003-fire-in-the-sky",
                   "slug": "003-fire-in-the-sky"
                 },
                 {
                   "category": "osint",
-                  "id": "universal-2026-main-osint-004",
+                  "id": "universal-ctf-2026-main-osint-004",
                   "name": "One_more_step",
-                  "path": "competitions/universal/2026/rounds/main/osint/004-one-more-step",
+                  "path": "competitions/universal-ctf/2026/rounds/main/osint/004-one-more-step",
                   "slug": "004-one-more-step"
                 },
                 {
                   "category": "osint",
-                  "id": "universal-2026-main-osint-005",
+                  "id": "universal-ctf-2026-main-osint-005",
                   "name": "Understand_me_pls",
-                  "path": "competitions/universal/2026/rounds/main/osint/005-understand-me-pls",
+                  "path": "competitions/universal-ctf/2026/rounds/main/osint/005-understand-me-pls",
                   "slug": "005-understand-me-pls"
                 },
                 {
                   "category": "pwn",
-                  "id": "universal-2026-main-pwn-001",
+                  "id": "universal-ctf-2026-main-pwn-001",
                   "name": "Cargo_Overrun",
-                  "path": "competitions/universal/2026/rounds/main/pwn/001-cargo-overrun",
+                  "path": "competitions/universal-ctf/2026/rounds/main/pwn/001-cargo-overrun",
                   "slug": "001-cargo-overrun"
                 },
                 {
                   "category": "pwn",
-                  "id": "universal-2026-main-pwn-002",
+                  "id": "universal-ctf-2026-main-pwn-002",
                   "name": "Freight_Yard",
-                  "path": "competitions/universal/2026/rounds/main/pwn/002-freight-yard",
+                  "path": "competitions/universal-ctf/2026/rounds/main/pwn/002-freight-yard",
                   "slug": "002-freight-yard"
                 },
                 {
                   "category": "pwn",
-                  "id": "universal-2026-main-pwn-003",
+                  "id": "universal-ctf-2026-main-pwn-003",
                   "name": "Train_Dispatch_Simulator",
-                  "path": "competitions/universal/2026/rounds/main/pwn/003-train-dispatch-simulator",
+                  "path": "competitions/universal-ctf/2026/rounds/main/pwn/003-train-dispatch-simulator",
                   "slug": "003-train-dispatch-simulator"
                 },
                 {
                   "category": "rev",
-                  "id": "universal-2026-main-rev-001",
+                  "id": "universal-ctf-2026-main-rev-001",
                   "name": "Aphelion_Vault",
-                  "path": "competitions/universal/2026/rounds/main/rev/001-aphelion-vault",
+                  "path": "competitions/universal-ctf/2026/rounds/main/rev/001-aphelion-vault",
                   "slug": "001-aphelion-vault"
                 },
                 {
                   "category": "rev",
-                  "id": "universal-2026-main-rev-002",
+                  "id": "universal-ctf-2026-main-rev-002",
                   "name": "Cold_Start",
-                  "path": "competitions/universal/2026/rounds/main/rev/002-cold-start",
+                  "path": "competitions/universal-ctf/2026/rounds/main/rev/002-cold-start",
                   "slug": "002-cold-start"
                 },
                 {
                   "category": "rev",
-                  "id": "universal-2026-main-rev-003",
+                  "id": "universal-ctf-2026-main-rev-003",
                   "name": "Narcissus",
-                  "path": "competitions/universal/2026/rounds/main/rev/003-narcissus",
+                  "path": "competitions/universal-ctf/2026/rounds/main/rev/003-narcissus",
                   "slug": "003-narcissus"
                 },
                 {
                   "category": "rev",
-                  "id": "universal-2026-main-rev-004",
+                  "id": "universal-ctf-2026-main-rev-004",
                   "name": "Proteus",
-                  "path": "competitions/universal/2026/rounds/main/rev/004-proteus",
+                  "path": "competitions/universal-ctf/2026/rounds/main/rev/004-proteus",
                   "slug": "004-proteus"
                 },
                 {
                   "category": "web",
-                  "id": "universal-2026-main-web-001",
+                  "id": "universal-ctf-2026-main-web-001",
                   "name": "Dead_Drop",
-                  "path": "competitions/universal/2026/rounds/main/web/001-dead-drop",
+                  "path": "competitions/universal-ctf/2026/rounds/main/web/001-dead-drop",
                   "slug": "001-dead-drop"
                 },
                 {
                   "category": "web",
-                  "id": "universal-2026-main-web-002",
+                  "id": "universal-ctf-2026-main-web-002",
                   "name": "Ghost_Freight",
-                  "path": "competitions/universal/2026/rounds/main/web/002-ghost-freight",
+                  "path": "competitions/universal-ctf/2026/rounds/main/web/002-ghost-freight",
                   "slug": "002-ghost-freight"
                 },
                 {
                   "category": "web",
-                  "id": "universal-2026-main-web-003",
+                  "id": "universal-ctf-2026-main-web-003",
                   "name": "House_Account",
-                  "path": "competitions/universal/2026/rounds/main/web/003-house-account",
+                  "path": "competitions/universal-ctf/2026/rounds/main/web/003-house-account",
                   "slug": "003-house-account"
                 },
                 {
                   "category": "web",
-                  "id": "universal-2026-main-web-004",
+                  "id": "universal-ctf-2026-main-web-004",
                   "name": "Paper_Trail",
-                  "path": "competitions/universal/2026/rounds/main/web/004-paper-trail",
+                  "path": "competitions/universal-ctf/2026/rounds/main/web/004-paper-trail",
                   "slug": "004-paper-trail"
                 },
                 {
                   "category": "web",
-                  "id": "universal-2026-main-web-005",
+                  "id": "universal-ctf-2026-main-web-005",
                   "name": "Phantom_Beacon",
-                  "path": "competitions/universal/2026/rounds/main/web/005-phantom-beacon",
+                  "path": "competitions/universal-ctf/2026/rounds/main/web/005-phantom-beacon",
                   "slug": "005-phantom-beacon"
                 },
                 {
                   "category": "web",
-                  "id": "universal-2026-main-web-006",
+                  "id": "universal-ctf-2026-main-web-006",
                   "name": "Stellar_Scope",
-                  "path": "competitions/universal/2026/rounds/main/web/006-stellar-scope",
+                  "path": "competitions/universal-ctf/2026/rounds/main/web/006-stellar-scope",
                   "slug": "006-stellar-scope"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/universal/2026/rounds/main"
+              "path": "competitions/universal-ctf/2026/rounds/main"
             }
           ],
           "year": 2026
         }
       ],
-      "id": "universal",
+      "id": "universal-ctf",
       "name": "Universal",
-      "path": "competitions/universal"
+      "path": "competitions/universal-ctf"
     }
   ],
   "schema_version": "1.0"
