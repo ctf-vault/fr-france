@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: norzhctf
+name: Norzh
+country: FR
+organizer:
+  name: NorzhCTF
+  website: https://www-ensibs.univ-ubs.fr/
+website: https://ctfd.norzh-ctf.fr/
+description: Norzh is a capture-the-flag competition organised by NorzhCTF. The archive contains 1 edition(s), from 2021 to 2021.
+metadata:
+  established_year: 2021
+  recurring: false
+  formats:
+  - hack-quest
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/602/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1301
+  url: https://ctftime.org/event/1301/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Norzh
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
