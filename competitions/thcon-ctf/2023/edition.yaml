@@ -1,0 +1,21 @@
+schema_version: '1.0'
+id: thcon-ctf-2023
+competition_id: thcon-ctf
+year: 2023
+name: THCon 2023
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: THCon23 CTF
+  url: https://ctftime.org/event/1986
+  type: third_party_archive
+  accessed: '2026-12-19'
+challenge_materials_imported: false
+notes: Edition indexed from confirmed-missing research; challenge materials not archived.
+  CTFtime "THCon23 CTF" held 22 Apr 2023.

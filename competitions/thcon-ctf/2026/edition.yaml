@@ -1,0 +1,21 @@
+schema_version: '1.0'
+id: thcon-ctf-2026
+competition_id: thcon-ctf
+year: 2026
+name: THCon 2026
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: THCon 2K26 CTF
+  url: https://ctftime.org/event/3186
+  type: third_party_archive
+  accessed: '2026-12-19'
+challenge_materials_imported: false
+notes: 'Edition indexed from confirmed-missing research; challenge materials not archived.
+  Evidence: CTFtime event listing; edition absent from index/index.json.'

@@ -1032,6 +1032,21 @@
             }
           ],
           "year": 2025
+        },
+        {
+          "divisions": [],
+          "name": "DaVinciCTF 2026",
+          "path": "competitions/davincictf/2026",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/davincictf/2026/rounds/main"
+            }
+          ],
+          "year": 2026
         }
       ],
       "id": "davincictf",
@@ -2667,6 +2682,21 @@
       "editions": [
         {
           "divisions": [],
+          "name": "Midnight Flag 2022",
+          "path": "competitions/midnightflag-ctf/2022",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/midnightflag-ctf/2022/rounds/main"
+            }
+          ],
+          "year": 2022
+        },
+        {
+          "divisions": [],
           "name": "Midnight Flag 2023",
           "path": "competitions/midnightflag-ctf/2023",
           "rounds": [
@@ -2955,6 +2985,21 @@
             }
           ],
           "year": 2024
+        },
+        {
+          "divisions": [],
+          "name": "Midnight Flag 2025",
+          "path": "competitions/midnightflag-ctf/2025",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/midnightflag-ctf/2025/rounds/main"
+            }
+          ],
+          "year": 2025
         },
         {
           "divisions": [],
@@ -3705,6 +3750,21 @@
         },
         {
           "divisions": [],
+          "name": "PwnMe 2023",
+          "path": "competitions/pwnme-ctf/2023",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/pwnme-ctf/2023/rounds/main"
+            }
+          ],
+          "year": 2023
+        },
+        {
+          "divisions": [],
           "name": "PwnMe 2025",
           "path": "competitions/pwnme-ctf/2025",
           "rounds": [
@@ -4352,6 +4412,21 @@
         },
         {
           "divisions": [],
+          "name": "THCon 2023",
+          "path": "competitions/thcon-ctf/2023",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/thcon-ctf/2023/rounds/main"
+            }
+          ],
+          "year": 2023
+        },
+        {
+          "divisions": [],
           "name": "THCon 2024",
           "path": "competitions/thcon-ctf/2024",
           "rounds": [
@@ -4598,6 +4673,21 @@
             }
           ],
           "year": 2025
+        },
+        {
+          "divisions": [],
+          "name": "THCon 2026",
+          "path": "competitions/thcon-ctf/2026",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/thcon-ctf/2026/rounds/main"
+            }
+          ],
+          "year": 2026
         }
       ],
       "id": "thcon-ctf",

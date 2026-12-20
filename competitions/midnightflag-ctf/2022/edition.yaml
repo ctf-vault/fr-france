@@ -1,0 +1,21 @@
+schema_version: '1.0'
+id: midnightflag-ctf-2022
+competition_id: midnightflag-ctf
+year: 2022
+name: Midnight Flag 2022
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Midnight Flag - INF3KTION
+  url: https://ctftime.org/event/1610
+  type: third_party_archive
+  accessed: '2026-12-19'
+challenge_materials_imported: false
+notes: Edition indexed from confirmed-missing research; challenge materials not archived.
+  CTFtime "Midnight Flag - INF3KTION" listed under 2022; no explicit year in name.
